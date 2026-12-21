@@ -3222,7 +3222,7 @@ let lastN=rN();addEventListener('resize',()=>{const n=rN();if(n!==lastN){lastN=n
 let instEvt=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEvt=e;if(view()==='start')render()});
 addEventListener('appinstalled',()=>{instEvt=null;if(view()==='start')render()});
-if(/^https?:/.test(location.protocol)&&'serviceWorker' in navigator){addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})})}
+if(/^https?:/.test(location.protocol)&&'serviceWorker' in navigator){addEventListener('load',()=>{navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')r.update().catch(()=>{})})}).catch(()=>{})})}
 if('launchQueue' in window){window.launchQueue.setConsumer(async lp=>{if(!lp.files||!lp.files.length)return;const h=lp.files[0];try{const f=await h.getFile();if(demo)leaveDemo();await loadFileObj(f,/\.(groei|json)$/i.test(h.name)?h:null)}catch(err){flash=String(err.message||err);render()}})}
 IDB.get('handle').then(h=>{if(h&&!handle&&!demo&&(D.spelers.length||D.config.ploeg))handle=h});
 $('lang').addEventListener('change',e=>{lang=e.target.value;D.config.taal=lang;try{localStorage.setItem(KEY+'-lang',lang)}catch{}render()});

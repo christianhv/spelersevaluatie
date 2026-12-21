@@ -1,6 +1,6 @@
 // Spelersevaluatie service worker: werkt offline na het eerste bezoek.
-// HTML: eerst netwerk (altijd de nieuwste versie als er internet is), anders uit de cache.
-const CACHE = 'spelersevaluatie-2026-12-21c';
+// HTML: eerst netwerk, zonder browsercache (altijd de nieuwste versie als er internet is), anders uit de cache.
+const CACHE = 'spelersevaluatie-2026-12-21d';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'handleiding.pdf',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 
@@ -17,7 +17,7 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
   if (req.url.endsWith('.zip')) return;
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then(res => {
+    e.respondWith(fetch(req, { cache: 'no-cache' }).then(res => {
       const copy = res.clone(); caches.open(CACHE).then(c => c.put('index.html', copy)); return res;
     }).catch(() => caches.match('index.html').then(r => r || caches.match('./'))));
     return;
