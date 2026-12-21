@@ -1,6 +1,6 @@
 // Spelersevaluatie service worker: werkt offline na het eerste bezoek.
 // HTML: eerst netwerk (altijd de nieuwste versie als er internet is), anders uit de cache.
-const CACHE = 'spelersevaluatie-2026-12-21b';
+const CACHE = 'spelersevaluatie-2026-12-21c';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'handleiding.pdf',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 
