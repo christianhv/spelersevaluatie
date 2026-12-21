@@ -1,0 +1,29 @@
+{
+  "name": "Spelersevaluatie",
+  "short_name": "Spelersevaluatie",
+  "description": "Offline tool voor jeugdtrainers: spelers evalueren, spelerskaarten maken en de ploeg bekijken.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d6b3c",
+  "theme_color": "#0d6b3c",
+  "lang": "nl",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/x-spelersevaluatie": [".groei"],
+        "application/x-opstelling": [".opstelling"]
+      },
+      "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"}],
+      "launch_type": "single-client"
+    }
+  ],
+  "launch_handler": {"client_mode": ["focus-existing", "auto"]}
+}
