@@ -176,7 +176,7 @@ details.more>summary:before{content:"▸";color:var(--mut);font-size:14px}detail
 @media(max-width:760px){.card{grid-template-columns:minmax(0,1fr)}.cedit{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.seg button{width:40px}.seg .ngb{width:auto;margin-left:2px;padding:0 8px}.crit{grid-template-columns:minmax(0,1fr)}.prev{text-align:left}.bar{grid-template-columns:minmax(0,1fr) 70px 40px}.fn{font-size:34px}#status{text-align:left}}
 @media print{header,.stick,button,.noprint{display:none!important}body{background:#fff}.panel{break-inside:avoid}}
-</style>
+.fo{opacity:0;transform:translateY(12px);transition:opacity .4s ease,transform .4s ease}.fo.fin{opacity:1;transform:none}@media print{.fo{opacity:1!important;transform:none!important}}</style>
 </head>
 <body>
 <header>
@@ -3130,6 +3130,13 @@ function parseNames(txt){return String(txt||'').split(/\r?\n/).map(l=>l.trim()).
  return{v:v||'',a:a||''}}).filter(x=>x.v||x.a)}
 function enterDemo(){if(!demo){realD=D;realDirty=dirty}demo=true;pair=null;D=fixPlayers(JSON.parse(JSON.stringify(DEMO)));if(!Array.isArray(D.doelen))D.doelen=JSON.parse(JSON.stringify(STDG));ronde=rlist().slice(-1)[0]||null;speler=null;flash='';location.hash='ploeg';render()}
 function leaveDemo(){if(!demo)return;demo=false;D=realD||blank();dirty=realDirty;realD=null;ronde=rlist().slice(-1)[0]||null;speler=null;pair=null}
+let fadeKey=null,fadeRaf=0;
+function fadeCheck(){fadeRaf=0;const vis=[...app.querySelectorAll('.fo:not(.fin)')].filter(x=>x.getBoundingClientRect().top<innerHeight-30);vis.forEach((x,j)=>{x.style.transitionDelay=Math.min(j,5)*70+'ms';x.classList.add('fin');setTimeout(()=>{x.classList.remove('fo','fin');x.style.transitionDelay=''},900)})}
+addEventListener('scroll',()=>{if(!fadeRaf&&app.querySelector('.fo:not(.fin)'))fadeRaf=requestAnimationFrame(fadeCheck)},{passive:true});
+function fadeIn(v){const k=v+'|'+(v==='kaart'?speler:'')+'|'+lang+'|'+demo;if(k===fadeKey)return;fadeKey=k;
+ const sel={start:'.welcome > *',ploeg:'#app > .grid > .panel, #app > .panel',kaart:'.card > div > *'}[v];
+ if(!sel||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ app.querySelectorAll(sel).forEach(x=>x.classList.add('fo'));requestAnimationFrame(()=>requestAnimationFrame(fadeCheck))}
 function render(){document.documentElement.lang=lang;$('lang').value=lang;$('ttl').textContent=t('title');document.title=t('title');
  $('teamsub').textContent=[D.config.club,D.config.ploeg,D.config.categorie,D.config.seizoen].filter(Boolean).join(' · ')||'';
  $('sbtxt').textContent=t('sbText');$('sbsave').innerHTML=ic('save')+'<span>'+esc(t('save'))+'</span>';
@@ -3139,7 +3146,7 @@ function render(){document.documentElement.lang=lang;$('lang').value=lang;$('ttl
  const v=view();$('nav').style.display=(v==='start'||v==='nieuw')?'none':'';[...$('nav').children].forEach((a,i)=>{a.innerHTML=ic(['home','team','card','eval','gear'][i])+'<span>'+(innerWidth<600?t('tabsS')[i]:esc(t('tabs')[i]))+'</span>';a.toggleAttribute('aria-current',a.hash==='#'+v)});
  const y=scrollY,bar=demo?`<div class="demob"><span class="dt">${ic('eye')}${t('demoShort')}</span><span class="da"><button class="lnk" id="d_start">${t('demoStart')}</button><span aria-hidden="true">·</span><button class="lnk" id="d_close">${t('demoClose')}</button></span></div>`:'';
  const intro=v==='start'||v==='nieuw';$('status').style.visibility=intro?'hidden':'';
- app.innerHTML=bar+(['ploeg','kaart','evalueren'].includes(v)?rbar(v)+(D.samengevoegd?`<div class="mgban">${ic('user2')}<span>${esc(t('mgBan').replace('{n}',D.samengevoegd.trainers.length).replace('{t}',D.samengevoegd.trainers.join(', ')).replace('{d}',D.samengevoegd.datum))}</span></div>`:''):'')+(v==='start'?startView():v==='nieuw'?nieuwView():v==='ploeg'?ploeg():v==='kaart'?kaart():v==='evalueren'?evalueren():instellingen());scrollTo(0,y);status()}
+ app.innerHTML=bar+(['ploeg','kaart','evalueren'].includes(v)?rbar(v)+(D.samengevoegd?`<div class="mgban">${ic('user2')}<span>${esc(t('mgBan').replace('{n}',D.samengevoegd.trainers.length).replace('{t}',D.samengevoegd.trainers.join(', ')).replace('{d}',D.samengevoegd.datum))}</span></div>`:''):'')+(v==='start'?startView():v==='nieuw'?nieuwView():v==='ploeg'?ploeg():v==='kaart'?kaart():v==='evalueren'?evalueren():instellingen());scrollTo(0,y);status();fadeIn(v)}
 const ch=(fn)=>{fn();persist();render()};
 
 $('cpy').addEventListener('click',e=>{if(e.target.closest('[data-about]')){aboutOpen=true;if(demo)leaveDemo();setTimeout(()=>{render();$('about')?.scrollIntoView({block:'start'})},0)}});
