@@ -16,7 +16,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spelersevaluatie</title>
-<meta name="theme-color" content="#0d6b3c">
+<meta name="theme-color" content="#3A5A30">
 <meta name="description" content="Spelers evalueren op 21 criteria, met een spelerskaart als PDF en een ploegoverzicht. Werkt in de browser, ook zonder internet.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Spelersevaluatie">
@@ -43,7 +43,7 @@
    COLOUR pitch green field, chalk white, one orange accent; score scale red to green
    TYPE system condensed sans for titles and figures + system sans (works offline)
    LAYOUT green header band with tabs and file buttons; panels; stacks below 600px */
-:root{color-scheme:light dark;--bg:light-dark(#f7f8f4,#0f1712);--panel:light-dark(#fff,#16211a);--ink:light-dark(#14201a,#e9efe9);--mut:light-dark(#5d6b62,#9fb0a5);--line:light-dark(#dde3dc,#2a382f);--pitch:#0d6b3c;--acc:#ff7a1a;--s1:#eef2e4;--s2:#d6e8c6;--s3:#b2d89c;--s4:#7cc47a;--s5:#3a9f62;--barc:#4f9e68}
+:root{color-scheme:light dark;--bg:light-dark(#f7f8f4,#0f1712);--panel:light-dark(#fff,#16211a);--ink:light-dark(#14201a,#e9efe9);--mut:light-dark(#5d6b62,#9fb0a5);--line:light-dark(#dde3dc,#2a382f);--pitch:#3A5A30;--acc:#ff7a1a;--s1:#eef2e4;--s2:#d6e8c6;--s3:#b2d89c;--s4:#7cc47a;--s5:#3a9f62;--barc:#4f9e68}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
@@ -2826,7 +2826,7 @@ function radarG(labels,cur,old,o={}){const n=labels.length;if(n<3)return'';const
  const poly=(a,st)=>{if(!a)return'';const q=a.map((v,i)=>v==null?null:pt(i,v).map(x=>x.toFixed(1)).join(',')).filter(Boolean);return q.length<3?'':`<polygon points="${q.join(' ')}" ${st}/>`};
  let h='';for(let r=2;r<=5;r++)h+=`<polygon points="${labels.map((_,i)=>pt(i,r).join(',')).join(' ')}" fill="none" stroke="var(--line)"/>`;
  labels.forEach((_,i)=>{const[x,y]=pt(i,5);h+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="var(--line)"/>`});
- h+=poly(old,'fill="none" stroke="var(--mut)" stroke-dasharray="5 4" stroke-width="2"')+poly(cur,'fill="rgba(13,107,60,.28)" stroke="var(--pitch)" stroke-width="3"');
+ h+=poly(old,'fill="none" stroke="var(--mut)" stroke-dasharray="5 4" stroke-width="2"')+poly(cur,'fill="rgba(58,90,48,.28)" stroke="var(--pitch)" stroke-width="3"');
  const hi=o.hi||{};labels.forEach((l,i)=>{const[x,y]=pt(i,5.45),anc=Math.abs(x-cx)<8?'middle':x>cx?'start':'end',c=hi[i]==='top'?'#1f8a4c':hi[i]==='low'?'#d0581f':'',w=hi[i]?'800':'600';
   h+=`<text x="${x.toFixed(1)}" y="${(y+(y<cy-5?-2:y>cy+5?fs:5)).toFixed(1)}" text-anchor="${anc}" style="font-size:${fs}px;font-weight:${w}${c?';fill:'+c:''}">${esc(l)}${o.vals===false?'':' '+nf(cur[i])}</text>`});
  return`<svg class="radar" viewBox="0 0 ${W} ${H}" role="img" aria-label="radar">${h}</svg>`}
@@ -2997,7 +2997,7 @@ function instellingen(){const c=D.config,ar=D.spelers.filter(p=>p.actief===false
  <div class="row"><input id="nsn" placeholder="${esc(t('sectionName'))}" style="flex:1"><label class="row" style="gap:6px"><input type="checkbox" id="nst" checked style="min-height:auto;width:20px;height:20px">${t('countsTotal')}</label><button id="adds">${t('addSection')}</button></div></div></details>
  <details class="advd" id="about"${aboutOpen?' open':''}><summary>${t('aboutL')}</summary><div class="panel" style="margin-top:12px"><p><b>Spelersevaluatie</b><br>© 2026 Christian Hernandez. ${esc(t('rights'))}.</p><p>${esc(t('lic1'))}</p><p>${esc(t('lic2'))}</p><ul class="note" style="margin-top:0"><li>${esc(t('lic3'))}</li><li>${esc(t('lic4'))}</li><li>${esc(t('lic5'))}</li></ul><p class="note">${esc(t('lic6'))}</p></div></details>`}
 
-const PC={pitch:[13,107,60],ink:[20,32,26],mut:[93,107,98],line:[221,227,220],s:[[238,242,228],[214,232,198],[178,216,156],[124,196,122],[58,159,98]],warnBg:[255,227,196],warn:[232,112,26],warnInk:[90,38,0]};
+const PC={pitch:[58,90,48],ink:[20,32,26],mut:[93,107,98],line:[221,227,220],s:[[238,242,228],[214,232,198],[178,216,156],[124,196,122],[58,159,98]],warnBg:[255,227,196],warn:[232,112,26],warnInk:[90,38,0]};
 const pcol=v=>v==null?PC.line:PC.s[v<1.75?0:v<2.5?1:v<3.25?2:v<4.25?3:4];
 const ps=x=>String(x??'').replace(/→/g,'->').replace(/[^\x00-\xFF€•–—‘’“”…]/g,'');
 function pfit(doc,txt,w,size,min){txt=ps(txt);let s=size;doc.setFontSize(s);while(doc.getTextWidth(txt)>w&&s>min){s-=.5;doc.setFontSize(s)}if(doc.getTextWidth(txt)>w){while(txt.length>1&&doc.getTextWidth(txt+'…')>w)txt=txt.slice(0,-1);txt+='…'}return txt}
