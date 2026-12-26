@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3A5A30">
+<title>Handleiding – Spelersevaluatie</title>
+<link rel="icon" href="icons/favicon-32.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F7F8F4;color:#14201A;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;padding-top:max(10px,env(safe-area-inset-top));background:#3A5A30;color:#fff}
+.bar a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:10px}
+.bar a:hover,.bar a:focus-visible{background:rgba(255,255,255,.14)}
+.bar .dl{background:#FF7A1A;color:#1A0D02}
+.bar .dl:hover,.bar .dl:focus-visible{background:#ff8c3a}
+.bar a{white-space:nowrap}@media(max-width:520px){.bar{padding-left:8px;padding-right:8px}.bar .lg{display:none}}
+main{max-width:860px;margin:0 auto;padding:16px 12px 40px;display:grid;gap:16px}
+main img{display:block;width:100%;height:auto;background:#fff;border:1px solid #DDE3DC;border-radius:6px;box-shadow:0 4px 16px rgba(20,32,26,.08)}
+@media print{.bar{display:none}main{padding:0;gap:0}main img{border:0;box-shadow:none;border-radius:0;page-break-after:always}}
+</style></head><body>
+<div class="bar">
+ <a href="./" id="back"><span aria-hidden="true">‹</span> <span id="tBack">Terug</span><span class="lg" id="tBack2">&nbsp;naar Spelersevaluatie</span></a>
+ <a href="handleiding.pdf" class="dl" download="Spelersevaluatie – handleiding.pdf" ><span class="lg" id="tDlA"></span><span>PDF</span><span class="lg" id="tDl">&nbsp;downloaden</span></a>
+</div>
+<main>
+ <img src="handleiding-1.webp" width="1240" height="1754" alt="Handleiding pagina 1: als app installeren, zo gebruik je het, de scores en goed om te weten">
+ <img src="handleiding-2.webp" width="1240" height="1754" alt="Handleiding pagina 2: de bestanden, een nieuwe ploeg starten, uitproberen met de voorbeelden en extra mogelijkheden" loading="lazy">
+</main>
+<script>
+(function(){
+ var L={es:['Volver',' a Spelersevaluatie','Descargar\u00a0'],en:['Back',' to Spelersevaluatie','Download\u00a0']},l;
+ try{l=localStorage.getItem('spelersevaluatie-autosave-v1-lang')}catch(e){}
+ if(L[l]){var g=function(i){return document.getElementById(i)};g('tBack').textContent=L[l][0];g('tBack2').textContent='\u00a0'+L[l][1].trim();g('tDlA').textContent=L[l][2];g('tDl').textContent=''}
+ document.getElementById('back').addEventListener('click',function(e){
+  try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(x){}
+ });
+})();
+</script>
+</body></html>
