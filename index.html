@@ -17,11 +17,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spelersevaluatie</title>
 <meta name="theme-color" content="#3A5A30">
-<meta name="description" content="Spelers evalueren op 21 criteria, met een spelerskaart als PDF en een ploegoverzicht. Werkt in de browser, ook zonder internet.">
+<meta name="description" content="Spelers evalueren op 25 criteria, met een spelerskaart als PDF en een ploegoverzicht. Werkt in de browser, ook zonder internet.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Spelersevaluatie">
 <meta property="og:title" content="Spelersevaluatie">
-<meta property="og:description" content="Spelers evalueren op 21 criteria, met een spelerskaart als PDF en een ploegoverzicht. Werkt in de browser, ook zonder internet.">
+<meta property="og:description" content="Spelers evalueren op 25 criteria, met een spelerskaart als PDF en een ploegoverzicht. Werkt in de browser, ook zonder internet.">
 <meta property="og:url" content="https://christianhv.github.io/spelersevaluatie/">
 <meta property="og:locale" content="nl_BE">
 <meta property="og:image" content="https://christianhv.github.io/spelersevaluatie/og-image.png">
@@ -895,15 +895,16 @@ function(t){t.__bidiEngine__=t.prototype.__bidiEngine__=function(t){var r,n,i,a,
 {
 const VERSIE=2,KEY='spelersevaluatie-autosave-v1';
 const L={
-nl:{opsEval:'Wedstrijden in deze periode: {a} van {b} gespeeld (uit Opstelling).',ihT:'Zet Spelersevaluatie op je beginscherm',ih1:'Tik op {i} <b>Deel</b>.',ih2:'Kies <b>Zet op beginscherm</b>. Niet te zien? Scrol naar beneden.',ih3:'Tik op <b>Voeg toe</b>.',ihN:'Daarna open je Spelersevaluatie met het icoon, ook zonder internet. Zie je het deel-icoon niet? Open deze pagina eerst in Safari.',ihTm:'Zet Spelersevaluatie in je Dock',ihM:'Kies in Safari <b>Archief › Voeg toe aan Dock</b>. Daarna open je Spelersevaluatie als app, ook zonder internet.',ihX:'Niet nu',doneL:'Klaar',impHow:'Hoe moet het bestand eruitzien?',tapEdit:'Tik op een naam of op de posities om ze aan te passen.',kwS:'Kwartaal',title:'Spelersevaluatie',demoShort:'Voorbeeld · er wordt niets bewaard',closeL:'Sluiten',instL:'Installeren als app',instX:'Met een eigen icoon; .groei-bestanden openen dan met dubbelklik.',localNote:'De tool verstuurt niets naar internet. Je bestanden bewaar je waar je zelf kiest.',manualL:'Handleiding (PDF)',offlineL:'Lokale versie (zip)',mgT:'Evaluaties van meerdere trainers samenvoegen',mgB:'Bestanden van andere trainers kiezen',mgNote:'Kies één of meer ploegbestanden (.groei) van andere trainers van deze ploeg. De tool maakt een nieuw bestand met het gemiddelde per criterium; ‘Niet gezien’ telt niet mee. Advies, doelen, aanwezigheid en potentieel komen uit jouw bestand. De originele bestanden blijven ongewijzigd.',mgIs:'Dit is al een samengevoegd bestand. Wil je opnieuw samenvoegen? Open dan eerst je eigen ploegbestand.',mgDone:'Samengevoegd bestand gemaakt met {n} trainers. Kies waar je het bewaart. Je eigen bestand blijft ongewijzigd.',mgBad:'{n} bestand(en) overgeslagen (geen ploegbestand).',mgUnm:'Niet gekoppeld (andere schrijfwijze?)',mgBan:'Samengevoegd bestand · gezamenlijke inschatting van {n} trainers: {t} · {d}. Iets gewijzigd? Voeg opnieuw samen vanuit je eigen bestand.',mgSuffix:'gemiddelde',mgMe:'Hoofdtrainer',mgTr:'Trainer',jointBy:'Gezamenlijke inschatting van {n} trainers',teamPdf:'Ploegrapport als PDF',teamRep:'Ploegrapport',nEval:'{n} spelers geëvalueerd',allCrit:'Alle criteria (gemiddelde)',teamLeg:'Groen = sterkste punten van de ploeg · oranje = trainingsfocus · stippellijn = vorige evaluatie',teamDisc:'Gemiddelde van de ploeg · inschatting van de trainer, geen meting. Bevat geen gegevens van individuele spelers.',keyHintC:'Tip: klik op een speler en gebruik de toetsen 1–5 (0 = niet gezien). Pijltjes ↑↓ om te bewegen.',emSp:'Per speler',emCr:'Per criterium',critSel:'Criterium',crProg:'{a} van {b} spelers ingevuld',nextCrit:'Volgend criterium',carryB:'Neem vorige scores over',carryX:'Je past daarna alleen aan wat veranderd is.',carryN:'{n} scores overgenomen van de vorige keer (gestippeld). Klik op de juiste score om te bevestigen, of bevestig alles in één keer.',carryAll:'Alles bevestigen',carryCrit:'Vorige scores overnemen voor wie nog niets heeft',carryTag:'overgenomen',svConvert:'Nieuw: ploegbestanden eindigen voortaan op .groei. Kies één keer waar je het wilt bewaren, bijvoorbeeld op dezelfde plaats. Het oude .json-bestand heb je daarna niet meer nodig.',teamFile:'Ploegbestand',svMissing:'Je ploegbestand werd niet meer gevonden. Misschien is het verplaatst of hernoemd. Kies waar je het wilt bewaren.',svDenied:'Zonder toestemming kan de tool je bestand niet bijwerken. Kies waar je het wilt bewaren.',svAgain:'Klik nog een keer op Opslaan om te kiezen waar je het bestand bewaart.',svDl:'Opgeslagen in je map Downloads.',svDlTip:'Tip: in Chrome of Edge wordt telkens hetzelfde bestand bijgewerkt.',tabsS:['Start','Ploeg','Kaart','Evalueren','Instellingen'],teamThema:'Ploeg per thema',coachOnly:'alleen voor trainers',omsNote:'B+→B- = omschakelen bij balverlies, B-→B+ = omschakelen bij balwinst.',moreM:'Meer',progT:'{a} van {b} spelers geëvalueerd',moreT:'Meer details',posShort:'Posities',goalsShort:'Doelen',keyHint:'Tip: klik op een criterium en gebruik de toetsen 1–5 (0 = niet gezien). Pijltjes ↑↓ om te bewegen.',opsAvail:'Beschikbaar voor {a} van {b} wedstrijden',colTr:'Training',colWd:'Gespeeld',rights:'Alle rechten voorbehouden',aboutL:'Over deze tool',lic1:'Trainers van KSC OLVE mogen deze tool vrij gebruiken en binnen de club delen.',lic2:'Zonder schriftelijke toestemming van de auteur is het niet toegestaan om:',lic3:'de tool of de code aan te passen of delen ervan te hergebruiken;',lic4:'de tool te verkopen of er geld voor te vragen;',lic5:'de tool door te geven aan of te gebruiken in andere clubs.',lic6:'Bevat jsPDF 2.5.2 (MIT-licentie).',backStart:'Terug naar start',pdfOne:'Spelerskaart',pdfMany:'Spelerskaarten',impExFile:'Voorbeeld spelerslijst',critT:'Evaluatiecriteria',savedShort:'Opgeslagen',sbText:'Je wijzigingen staan nog niet in je bestand.',stTip:'Klik om op te slaan (Ctrl+S)',opsH:'Spelers uit Opstelling',opsB:'Spelers uit Opstelling halen',opsPN:'Haalt de spelers en hun posities uit je Opstelling-bestand, zodat je de namen niet zelf hoeft te typen. De wedstrijden tonen bij Evalueren hoe vaak je een speler in een wedstrijd zag.',opsCur:'Gekoppeld: {n} wedstrijden',opsAtt:'Spelers uit Opstelling halen',opsUpd:'Opstelling opnieuw inlezen',rbL:'Evaluatie',rbOld:'Eerdere',rbNew:'Nieuwe evaluatie',rbFirst:'Start je eerste evaluatie',rbNow:'Je evalueert',rbDay:'Kies een dag',rbCancel:'Annuleren',tabs:['Start','Ploeg','Spelerskaart','Evalueren','Instellingen'],load:'Laden',save:'Opslaan',unsaved:'Niet opgeslagen wijzigingen',savedAt:'Opgeslagen in',noFile:'Nog niet in een bestand opgeslagen',moment:'Evaluatiemoment',none:'Geen evaluatiemoment',team:'Ploegoverzicht',strong:'Sterk als ploeg',focus:'Trainingsfocus voor de ploeg',all:'Alle spelers',sort:'Sorteren op',name:'Naam',total:'Totaal',growth:'Vooruitgang',notCount:'telt niet mee',totNote:'Totaal = gemiddelde van de secties die meetellen. Fysiek telt standaard niet mee in het totaal (aan te passen in Instellingen). Klik op een naam voor de spelerskaart.',bestGrowth:'Grootste vooruitgang',growthEmpty:'Verschijnt zodra er een tweede evaluatiemoment is.',positions:'Posities in de ploeg',mainPos:'Vet = hoofdpositie.',noEval:'Nog geen evaluaties voor dit moment.',startEval:'Begin met evalueren',noPlayers:'Nog geen spelers. Voeg ze toe bij Instellingen.',of:'van',notYet:'heeft nog geen evaluatie voor',evalNow:'Nu evalueren',noPos:'Nog geen posities ingevuld',att:'Aanwezig op training',prev:'vorige',dashed:'stippellijn',strengths:'Sterke punten',work:'Werkpunten',advice:'Advies van de trainer',noAdvice:'Nog geen advies.',copy:'Kopieer als tekst',copied:'Gekopieerd.',copyFail:'Kopiëren lukte niet.',print:'Afdrukken',pdfSave:'PDF opslaan',pdfAll:'Alle kaarten als PDF',privPot:'Alleen voor trainers · Prestatie t.o.v. potentieel',notInTotal:'Telt niet mee in het totaal',evalTitle:'Evalueren',player:'Speler',filled:'criteria ingevuld',newMoment:'Nieuwe evaluatie: kies een dag',add:'Toevoegen',posTitle:'Posities (max. 3, in volgorde)',attUnit:'% van de trainingen (bv. uit Twizzit)',pot:'Prestatie t.o.v. potentieel',potNote:'Presteert de speler zoals hij kan? 3 = zoals verwacht, hoger = boven verwachting. Alleen voor trainers, telt niet mee.',adviceHint:'2 sterke punten en 1 à 2 concrete werkpunten.',nextPlayer:'Volgende speler',converted:'omgezet',settings:'Instellingen',teamData:'Ploeggegevens',club:'Club',teamName:'Ploeg',category:'Categorie',season:'Seizoen',trainer:'Trainer',players:'Spelers',addPlayer:'Speler toevoegen',namePh:'Achternaam Voornaam',archive:'Archiveren',restore:'Terugzetten',archived:'Gearchiveerde spelers',archivedNote:'Gearchiveerde spelers verdwijnen uit de lijsten; hun historiek blijft in het bestand.',moments:'Evaluatiemomenten',remove:'Verwijderen',sections:'Secties en criteria',countsTotal:'telt mee in totaal',addCrit:'Criterium toevoegen',critName:'Naam',critShort:'Korte naam (tabel)',critDesc:'Omschrijving',addSection:'Sectie toevoegen',sectionName:'Naam van de sectie',file:'Bestand',newTeam:'Nieuwe lege ploeg',csv:'Exporteer naar Excel (CSV)',confirmDel:'Zeker verwijderen? Ingevulde scores worden niet meer getoond.',confirmNew:'Een nieuwe lege ploeg starten? Bewaar eerst je huidige bestand.',confirmMoment:'Dit evaluatiemoment en alle evaluaties ervan verwijderen?',loadErr:'Dit bestand is geen geldig evaluatiebestand.',loaded:'Bestand geladen',exists:'Bestaat al',fileNote:'Opslaan bewaart alles in één ploegbestand per seizoen. Later open je het via Start → Mijn ploeg openen. De browser bewaart ook tussentijds, maar dat is geen back-up.',restored:'Je laatste werk is hersteld uit de browser.',lastMoment:'Kies eerst een evaluatiemoment of maak er een bij Evalueren.',sample:'',lowAttT:'Weinig aanwezig op training',lowAttX:'Minder dan 60% aanwezig op training in deze periode. Regelmatig trainen is belangrijk om te blijven groeien. De trainer kon deze speler ook minder zien, dus deze evaluatie is minder volledig.',teamSec:'Ploeg per sectie',teamCrit:'Ploeg per criterium',legTop:'groen = sterkste punten',legLow:'oranje = trainingsfocus',tplSave:'Sjabloon maken',tplNote:'Een sjabloon bevat alleen de secties en criteria, zonder spelers of evaluaties. Geef het aan andere trainers: zij openen het via Start → Mijn ploeg openen en beginnen meteen met jouw criteria.',tplDone:'Sjabloon opgeslagen (alleen secties en criteria).',tplLoaded:'Sjabloon geladen. Vul hieronder de ploeggegevens in en voeg je spelers toe. Bewaar daarna met Opslaan.',scaleL:['Beginnend','In ontwikkeling','Op niveau','Sterk','Uitblinker'],scaleT:'Betekenis van de scores',disc:'Deze kaart is de inschatting van de trainer op dit moment, geen meting.',covT:'Wat heb jij gezien in deze periode?',covTr:'Trainingen',covWd:'Wedstrijden',covTrO:['—','Alle trainingen','Een deel (bv. 1 keer per week)','Zelden'],covWdO:['—','(Bijna) alle','Soms','Niet'],covOv:'Andere trainers geraadpleegd (namen)',covNote:'Elke blik telt. De kaart vermeldt gewoon wat je zag.',covPl:'Besproken met andere trainer(s)',limT:'Gezien tijdens',limTr:['','alle trainingen','een deel van de trainingen','zelden op training'],limWd:['','(bijna) alle wedstrijden','sommige wedstrijden','geen wedstrijden'],limOv:'Aangevuld met de inschatting van ',limOvD:'andere trainers',limNo:'Steun ook op de inschatting van andere trainers.',ng:'Niet gezien',ngS:'niet gezien',covReq:'Eerste stap: duid aan wat je in deze periode hebt gezien. Daarna verschijnen de spelers.',impBtn:'Importeer uit Excel/CSV',impEx:'Voorbeeldbestand',impNote:'Kolommen: Voornaam, Achternaam en optioneel geboortekwartaal (T1–T4) of geboortedatum. De eerste rij mag een kop zijn.',impDone:'{a} speler(s) toegevoegd',impSkip:'{b} overgeslagen (bestonden al of leeg)',impErr:'Dit bestand kon niet gelezen worden. Gebruik .xlsx of .csv met twee kolommen.',impH:['Voornaam','Achternaam'],fn:'Voornaam',ln:'Achternaam',kw:'Geboortekwartaal',kwNote:'Spelers geboren vroeg in het jaar (T1) zijn vaak verder in hun ontwikkeling dan spelers van het einde van het jaar (T4). Hou daar rekening mee, vooral bij fysiek.',goalsT:'Doelen voor de volgende periode',goalPh:'bv. vaker met links passen',prevGoals:'Doelen van de vorige keer',gSt:['Gehaald','Deels','Nog niet'],opsT:'Wedstrijden',opsPlayed:'{a} van {b} gespeeld',opsAbs:'Afwezig',opsSt:{ziek:'ziek',geblesseerd:'geblesseerd',eigen:'persoonlijke reden',geschorst:'geschorst',trainer:'keuze trainer'},opsNone:'Geen wedstrijden in deze periode.',opsPriv:'Alleen voor trainers',opsDone:'Opstelling geladen: {m} wedstrijden, {k} spelers gekoppeld, {n} nieuwe spelers.',opsFrom:'uit Opstelling',pairT:'Spelers koppelen',pairNote:'Deze namen werden niet automatisch herkend. Kies bij wie ze horen.',pairNew:'Nieuwe speler toevoegen',pairSkip:'Overslaan',pairOk:'Bevestigen',t2T:'Evaluatie van een andere trainer',t2Note:'Laad het ploegbestand van een collega die dezelfde spelers evalueerde, met hetzelfde sjabloon. De scores worden per criterium gemiddeld; ‘Niet gezien’ telt niet mee.',t2Load:'Bestand van andere trainer openen',t2By:'Evaluatie door 2 trainers',t2Only:'Evaluatie door',t2Loaded:'Evaluatie van {n} geladen: {k} spelers gekoppeld.',t2Cur:'Geladen: evaluatie van {n}',t2Diff:'Grote verschillen tussen trainers',t2DiffNote:'2 punten of meer verschil. Alleen voor trainers, om samen te bespreken.',t2None:'Geen grote verschillen.',t2Err:'Dit is geen ploegbestand van de spelersevaluatie.',goalLib:'Doelen',goalLibNote:'Deze doelen verschijnen in de keuzelijst bij Evalueren. Voeg je eigen doelen toe; ze worden bewaard in het ploegbestand en in het sjabloon.',goalSug:'Voorgesteld (werkpunten van deze speler)',goalFree:'Eigen tekst…',goalNone:'— Kies een doel —',goalAdd:'Doel toevoegen',goalCrit:'Criterium',goalText:'Nieuw doel',goalOwn:'eigen',wTitle:'Welkom',wSub:'Wat wil je doen?',wNew:'Nieuwe ploeg starten',wNewS:'In 2 minuten klaar: ploegnaam, spelers en starten. De criteria staan al klaar.',wOpen:'Mijn ploeg openen',wOpenS:'Open het ploegbestand dat je eerder bewaarde.',wDemo:'Bekijk een voorbeeld',wDemoS:'Zie meteen hoe het werkt, met een fictieve ploeg. Er wordt niets bewaard.',wCont:'Verder met',wContS:'Laatst gewerkt',wHome:'Startscherm',demoBar:'Dit is een voorbeeld met fictieve spelers. Er wordt niets bewaard.',demoStart:'Start je eigen ploeg',demoClose:'Voorbeeld sluiten',demoNoSave:'In het voorbeeld wordt niets bewaard. Start je eigen ploeg om op te slaan.',nzT:'Nieuwe ploeg',nz1:'Je ploeg',nz2:'Je spelers',nz2S:'Plak of typ de namen, één per regel: Voornaam Achternaam. Je kan ze kopiëren uit Twizzit, WhatsApp of Excel.',nz2P:'Lucas Maes\nNoah Janssens\n…',nz3:'Starten',nz3S:'De 21 criteria en de doelen staan al klaar. Je kan ze later aanpassen in Instellingen.',nzGo:'Start eerste evaluatie',nzImp:'of importeer uit Excel/CSV',nzCount:'{n} spelers',nzNeed:'Vul minstens een ploegnaam of één speler in.',nzReplace:'Je huidige ploeg wordt gesloten. Heb je die bewaard met Opslaan?',advT:'Geavanceerd',advS:'Tweede trainer, sjabloon, export, doelen en criteria aanpassen',nextEval:'Start je eerste evaluatie',nextPlayers:'Spelers toevoegen',scale:'Schaal 1–5',startBtn:'Start evaluatie',dayHint:'Wordt bewaard per maand. Kies je een dag in een maand die al bestaat, dan ga je verder met die evaluatie.'},
-es:{opsEval:'Partidos en este periodo: {a} de {b} jugados (de Opstelling).',ihT:'Pon Spelersevaluatie en tu pantalla de inicio',ih1:'Toca {i} <b>Compartir</b>.',ih2:'Elige <b>Añadir a pantalla de inicio</b>. ¿No aparece? Desliza hacia abajo.',ih3:'Toca <b>Añadir</b>.',ihN:'Después abres Spelersevaluatie con el icono, también sin internet. ¿No ves el icono de compartir? Abre primero esta página en Safari.',ihTm:'Pon Spelersevaluatie en tu Dock',ihM:'En Safari elige <b>Archivo › Añadir al Dock</b>. Después abres Spelersevaluatie como app, también sin internet.',ihX:'Ahora no',doneL:'Listo',impHow:'¿Cómo debe ser el archivo?',tapEdit:'Toca un nombre o las posiciones para cambiarlos.',kwS:'Trimestre',title:'Evaluación de jugadores',demoShort:'Ejemplo · no se guarda nada',closeL:'Cerrar',instL:'Instalar como app',instX:'Con su propio icono; los archivos .groei se abren con doble clic.',localNote:'La herramienta no envía nada a internet. Tus archivos los guardas donde tú elijas.',manualL:'Manual (PDF, en neerlandés)',offlineL:'Versión local (zip)',mgT:'Juntar evaluaciones de varios entrenadores',mgB:'Elegir archivos de otros entrenadores',mgNote:'Elige uno o más archivos del equipo (.groei) de otros entrenadores de este equipo. La herramienta crea un archivo nuevo con la media por criterio; ‘No visto’ no cuenta. Consejo, objetivos, asistencia y potencial vienen de tu archivo. Los archivos originales no cambian.',mgIs:'Este ya es un archivo combinado. ¿Quieres volver a juntar? Abre primero tu propio archivo del equipo.',mgDone:'Archivo combinado creado con {n} entrenadores. Elige dónde guardarlo. Tu propio archivo no cambia.',mgBad:'{n} archivo(s) omitido(s) (no es un archivo de equipo).',mgUnm:'Sin emparejar (¿otra forma de escribir?)',mgBan:'Archivo combinado · valoración conjunta de {n} entrenadores: {t} · {d}. ¿Algo cambió? Vuelve a juntar desde tu propio archivo.',mgSuffix:'media',mgMe:'Entrenador principal',mgTr:'Entrenador',jointBy:'Valoración conjunta de {n} entrenadores',teamPdf:'Informe del equipo en PDF',teamRep:'Informe del equipo',nEval:'{n} jugadores evaluados',allCrit:'Todos los criterios (media)',teamLeg:'Verde = puntos más fuertes del equipo · naranja = foco de entrenamiento · línea discontinua = evaluación anterior',teamDisc:'Media del equipo · valoración del entrenador, no una medición. No contiene datos de jugadores individuales.',keyHintC:'Consejo: haz clic en un jugador y usa las teclas 1–5 (0 = no visto). Flechas ↑↓ para moverte.',emSp:'Por jugador',emCr:'Por criterio',critSel:'Criterio',crProg:'{a} de {b} jugadores rellenados',nextCrit:'Siguiente criterio',carryB:'Copiar las notas anteriores',carryX:'Después solo cambias lo que ha cambiado.',carryN:'{n} notas copiadas de la vez anterior (con línea discontinua). Haz clic en la nota correcta para confirmarla, o confírmalo todo de una vez.',carryAll:'Confirmar todo',carryCrit:'Copiar las notas anteriores para quien aún no tiene',carryTag:'copiada',svConvert:'Novedad: los archivos del equipo terminan ahora en .groei. Elige una vez dónde guardarlo, por ejemplo en el mismo sitio. Después ya no necesitas el archivo .json antiguo.',teamFile:'Archivo del equipo',svMissing:'No se encontró tu archivo del equipo. Quizás se movió o se cambió de nombre. Elige dónde quieres guardarlo.',svDenied:'Sin permiso, la herramienta no puede actualizar tu archivo. Elige dónde quieres guardarlo.',svAgain:'Haz clic otra vez en Guardar para elegir dónde guardar el archivo.',svDl:'Guardado en tu carpeta de Descargas.',svDlTip:'Consejo: en Chrome o Edge se actualiza siempre el mismo archivo.',tabsS:['Inicio','Equipo','Ficha','Evaluar','Ajustes'],teamThema:'Equipo por tema',coachOnly:'solo para entrenadores',omsNote:'B+→B- = transición tras pérdida, B-→B+ = transición tras recuperación.',moreM:'Más',progT:'{a} de {b} jugadores evaluados',moreT:'Más detalles',posShort:'Posiciones',goalsShort:'Objetivos',keyHint:'Consejo: haz clic en un criterio y usa las teclas 1–5 (0 = no visto). Flechas ↑↓ para moverte.',opsAvail:'Disponible para {a} de {b} partidos',colTr:'Entreno',colWd:'Jugados',rights:'Todos los derechos reservados',aboutL:'Sobre esta herramienta',lic1:'Los entrenadores de KSC OLVE pueden usar esta herramienta libremente y compartirla dentro del club.',lic2:'Sin permiso por escrito del autor no está permitido:',lic3:'modificar la herramienta o el código, ni reutilizar partes de él;',lic4:'vender la herramienta o cobrar por ella;',lic5:'pasarla a otros clubes o usarla en ellos.',lic6:'Incluye jsPDF 2.5.2 (licencia MIT).',backStart:'Volver al inicio',pdfOne:'Ficha',pdfMany:'Fichas',impExFile:'Ejemplo lista de jugadores',critT:'Criterios de evaluación',savedShort:'Guardado',sbText:'Tus cambios todavía no están en tu archivo.',stTip:'Haz clic para guardar (Ctrl+S)',opsH:'Jugadores de Opstelling',opsB:'Traer jugadores de Opstelling',opsPN:'Trae los jugadores y sus posiciones de tu archivo de Opstelling, para no tener que escribir los nombres. Los partidos muestran en Evaluar cuántas veces viste a un jugador en un partido.',opsCur:'Vinculado: {n} partidos',opsAtt:'Traer jugadores de Opstelling',opsUpd:'Volver a leer Opstelling',rbL:'Evaluación',rbOld:'Anteriores',rbNew:'Nueva evaluación',rbFirst:'Empieza tu primera evaluación',rbNow:'Estás evaluando',rbDay:'Elige un día',rbCancel:'Cancelar',tabs:['Inicio','Equipo','Ficha del jugador','Evaluar','Ajustes'],load:'Cargar',save:'Guardar',unsaved:'Cambios sin guardar',savedAt:'Guardado en',noFile:'Aún no guardado en un archivo',moment:'Evaluación',none:'Sin evaluaciones',team:'Resumen del equipo',strong:'Fuerte como equipo',focus:'Enfoque de entrenamiento del equipo',all:'Todos los jugadores',sort:'Ordenar por',name:'Nombre',total:'Total',growth:'Progreso',notCount:'no cuenta',totNote:'Total = media de las secciones que cuentan. El físico no cuenta por defecto en el total (se puede cambiar en Ajustes). Haz clic en un nombre para ver su ficha.',bestGrowth:'Mayor progreso',growthEmpty:'Aparece cuando haya una segunda evaluación.',positions:'Posiciones en el equipo',mainPos:'Negrita = posición principal.',noEval:'Todavía no hay evaluaciones en este mes.',startEval:'Empieza a evaluar',noPlayers:'Aún no hay jugadores. Añádelos en Ajustes.',of:'de',notYet:'todavía no tiene evaluación en',evalNow:'Evaluar ahora',noPos:'Sin posiciones',att:'Asistencia a entrenos',prev:'anterior',dashed:'línea discontinua',strengths:'Puntos fuertes',work:'Puntos a mejorar',advice:'Consejo del entrenador',noAdvice:'Sin consejo todavía.',copy:'Copiar como texto',copied:'Copiado.',copyFail:'No se pudo copiar.',print:'Imprimir',pdfSave:'Guardar PDF',pdfAll:'Todas las fichas en PDF',privPot:'Solo para entrenadores · Rendimiento frente a su potencial',notInTotal:'No cuenta en el total',evalTitle:'Evaluar',player:'Jugador',filled:'criterios rellenados',newMoment:'Nueva evaluación: elige un día',add:'Añadir',posTitle:'Posiciones (máx. 3, en orden)',attUnit:'% de los entrenamientos (p. ej. de Twizzit)',pot:'Rendimiento frente a su potencial',potNote:'¿Rinde el jugador según lo que puede? 3 = como se espera, más alto = por encima. Solo para entrenadores, no cuenta.',adviceHint:'2 puntos fuertes y 1 o 2 puntos concretos a mejorar.',nextPlayer:'Siguiente jugador',converted:'convertido',settings:'Ajustes',teamData:'Datos del equipo',club:'Club',teamName:'Equipo',category:'Categoría',season:'Temporada',trainer:'Entrenador',players:'Jugadores',addPlayer:'Añadir jugador',namePh:'Apellido Nombre',archive:'Archivar',restore:'Recuperar',archived:'Jugadores archivados',archivedNote:'Los jugadores archivados desaparecen de las listas; su historial se queda en el archivo.',moments:'Evaluaciones',remove:'Eliminar',sections:'Secciones y criterios',countsTotal:'cuenta en el total',addCrit:'Añadir criterio',critName:'Nombre',critShort:'Nombre corto (tabla)',critDesc:'Descripción',addSection:'Añadir sección',sectionName:'Nombre de la sección',file:'Archivo',newTeam:'Nuevo equipo vacío',csv:'Exportar a Excel (CSV)',confirmDel:'¿Seguro que quieres eliminarlo? Las notas ya puestas dejarán de mostrarse.',confirmNew:'¿Empezar un equipo vacío? Guarda antes tu archivo actual.',confirmMoment:'¿Eliminar esta evaluación y todas sus notas?',loadErr:'Este archivo no es un archivo de evaluación válido.',loaded:'Archivo cargado',exists:'Ya existe',fileNote:'Guardar pone todo en un archivo de equipo por temporada. Más tarde lo abres desde Inicio → Abrir mi equipo. El navegador también guarda mientras trabajas, pero no es una copia de seguridad.',restored:'Se ha recuperado tu último trabajo del navegador.',lastMoment:'Elige primero una evaluación o crea una en Evaluar.',lowAttT:'Poca asistencia a entrenos',lowAttX:'Menos del 60% de asistencia a los entrenamientos en este periodo. Entrenar con regularidad es importante para seguir creciendo. El entrenador también pudo ver menos a este jugador, así que esta evaluación es menos completa.',teamSec:'Equipo por sección',teamCrit:'Equipo por criterio',legTop:'verde = puntos más fuertes',legLow:'naranja = enfoque de entrenamiento',tplSave:'Crear plantilla',tplNote:'Una plantilla solo contiene las secciones y los criterios, sin jugadores ni evaluaciones. Pásasela a otros entrenadores: la abren desde Inicio → Abrir mi equipo y empiezan directamente con tus criterios.',tplDone:'Plantilla guardada (solo secciones y criterios).',tplLoaded:'Plantilla cargada. Rellena abajo los datos del equipo y añade tus jugadores. Después guarda con Guardar.',scaleL:['Iniciando','En desarrollo','En su nivel','Fuerte','Destacado'],scaleT:'Qué significan las notas',disc:'Esta ficha es la valoración del entrenador en este momento, no una medición.',covT:'¿Qué has visto en este periodo?',covTr:'Entrenamientos',covWd:'Partidos',covTrO:['—','Todos los entrenamientos','Una parte (p. ej. 1 vez por semana)','Pocas veces'],covWdO:['—','(Casi) todos','Algunos','Ninguno'],covOv:'Otros entrenadores consultados (nombres)',covNote:'Cada mirada cuenta. La ficha simplemente indica lo que viste.',covPl:'Comentado con otro(s) entrenador(es)',limT:'Visto en',limTr:['','todos los entrenamientos','parte de los entrenamientos','pocas veces en el entrenamiento'],limWd:['','(casi) todos los partidos','algunos partidos','ningún partido'],limOv:'Completado con la valoración de ',limOvD:'otros entrenadores',limNo:'Apóyate también en la valoración de otros entrenadores.',ng:'No visto',ngS:'no visto',covReq:'Primer paso: indica qué has visto en este periodo. Después aparecen los jugadores.',impBtn:'Importar desde Excel/CSV',impEx:'Archivo de ejemplo',impNote:'Columnas: Nombre, Apellido y, opcional, trimestre de nacimiento (T1–T4) o fecha de nacimiento. La primera fila puede ser un encabezado.',impDone:'{a} jugador(es) añadido(s)',impSkip:'{b} omitidos (ya existían o vacíos)',impErr:'No se pudo leer este archivo. Usa .xlsx o .csv con dos columnas.',impH:['Nombre','Apellido'],fn:'Nombre',ln:'Apellido',kw:'Trimestre de nacimiento',kwNote:'Los jugadores nacidos a principios de año (T1) suelen ir más avanzados en su desarrollo que los de finales de año (T4). Tenlo en cuenta, sobre todo en el físico.',goalsT:'Objetivos para el próximo periodo',goalPh:'p. ej. pasar más con la izquierda',prevGoals:'Objetivos de la vez anterior',gSt:['Cumplido','En parte','Todavía no'],opsT:'Partidos',opsPlayed:'{a} de {b} jugados',opsAbs:'Ausente',opsSt:{ziek:'enfermo',geblesseerd:'lesionado',eigen:'motivo personal',geschorst:'sancionado',trainer:'decisión del entrenador'},opsNone:'No hay partidos en este periodo.',opsPriv:'Solo para entrenadores',opsDone:'Opstelling cargado: {m} partidos, {k} jugadores emparejados, {n} jugadores nuevos.',opsFrom:'de Opstelling',pairT:'Emparejar jugadores',pairNote:'Estos nombres no se reconocieron automáticamente. Elige a quién corresponden.',pairNew:'Añadir jugador nuevo',pairSkip:'Omitir',pairOk:'Confirmar',t2T:'Evaluación de otro entrenador',t2Note:'Carga el archivo de equipo de un compañero que evaluó a los mismos jugadores, con la misma plantilla. Las notas se promedian por criterio; ‘No visto’ no cuenta.',t2Load:'Abrir archivo de otro entrenador',t2By:'Evaluación de 2 entrenadores',t2Only:'Evaluación de',t2Loaded:'Evaluación de {n} cargada: {k} jugadores emparejados.',t2Cur:'Cargada: evaluación de {n}',t2Diff:'Diferencias grandes entre entrenadores',t2DiffNote:'2 puntos o más de diferencia. Solo para entrenadores, para hablarlo juntos.',t2None:'No hay diferencias grandes.',t2Err:'Este no es un archivo de equipo de la evaluación.',goalLib:'Objetivos',goalLibNote:'Estos objetivos aparecen en el desplegable de Evaluar. Añade los tuyos; se guardan en el archivo del equipo y en la plantilla.',goalSug:'Sugeridos (puntos a mejorar de este jugador)',goalFree:'Texto propio…',goalNone:'— Elige un objetivo —',goalAdd:'Añadir objetivo',goalCrit:'Criterio',goalText:'Nuevo objetivo',goalOwn:'propio',wTitle:'Bienvenido',wSub:'¿Qué quieres hacer?',wNew:'Empezar un equipo nuevo',wNewS:'Listo en 2 minutos: nombre del equipo, jugadores y a empezar. Los criterios ya están preparados.',wOpen:'Abrir mi equipo',wOpenS:'Abre el archivo de equipo que guardaste antes.',wDemo:'Ver un ejemplo',wDemoS:'Mira enseguida cómo funciona, con un equipo ficticio. No se guarda nada.',wCont:'Continuar con',wContS:'Último trabajo',wHome:'Inicio',demoBar:'Esto es un ejemplo con jugadores ficticios. No se guarda nada.',demoStart:'Empieza tu equipo',demoClose:'Cerrar ejemplo',demoNoSave:'En el ejemplo no se guarda nada. Empieza tu equipo para poder guardar.',nzT:'Equipo nuevo',nz1:'Tu equipo',nz2:'Tus jugadores',nz2S:'Pega o escribe los nombres, uno por línea: Nombre Apellido. Puedes copiarlos de Twizzit, WhatsApp o Excel.',nz2P:'Lucas Maes\nNoah Janssens\n…',nz3:'Empezar',nz3S:'Los 21 criterios y los objetivos ya están preparados. Puedes cambiarlos después en Ajustes.',nzGo:'Empezar la primera evaluación',nzImp:'o importar desde Excel/CSV',nzCount:'{n} jugadores',nzNeed:'Rellena al menos el nombre del equipo o un jugador.',nzReplace:'Se cerrará tu equipo actual. ¿Lo has guardado con Guardar?',advT:'Avanzado',advS:'Segundo entrenador, plantilla, exportar, objetivos y criterios',nextEval:'Empieza tu primera evaluación',nextPlayers:'Añadir jugadores',scale:'Escala 1–5',startBtn:'Empezar evaluación',dayHint:'Se guarda por mes. Si eliges un día de un mes que ya existe, sigues con esa evaluación.'},
-en:{opsEval:'Matches in this period: {a} of {b} played (from Opstelling).',ihT:'Add Spelersevaluatie to your Home Screen',ih1:'Tap {i} <b>Share</b>.',ih2:'Choose <b>Add to Home Screen</b>. Not there? Scroll down.',ih3:'Tap <b>Add</b>.',ihN:'Then open Spelersevaluatie from the icon, even offline. Don’t see the share icon? Open this page in Safari first.',ihTm:'Add Spelersevaluatie to your Dock',ihM:'In Safari choose <b>File › Add to Dock</b>. Then open Spelersevaluatie as an app, even offline.',ihX:'Not now',doneL:'Done',impHow:'What should the file look like?',tapEdit:'Tap a name or the positions to change them.',kwS:'Quarter',title:'Player evaluation',demoShort:'Example · nothing is saved',closeL:'Close',instL:'Install as app',instX:'With its own icon; .groei files then open with a double-click.',localNote:'The tool sends nothing to the internet. You keep your files wherever you choose.',manualL:'Manual (PDF, in Dutch)',offlineL:'Local version (zip)',mgT:'Combine evaluations of several coaches',mgB:'Choose files of other coaches',mgNote:'Choose one or more team files (.groei) from other coaches of this team. The tool creates a new file with the average per criterion; ‘Not seen’ does not count. Advice, goals, attendance and potential come from your file. The original files stay unchanged.',mgIs:'This is already a combined file. Want to combine again? Open your own team file first.',mgDone:'Combined file created with {n} coaches. Choose where to save it. Your own file stays unchanged.',mgBad:'{n} file(s) skipped (not a team file).',mgUnm:'Not matched (different spelling?)',mgBan:'Combined file · joint assessment of {n} coaches: {t} · {d}. Something changed? Combine again from your own file.',mgSuffix:'average',mgMe:'Head coach',mgTr:'Coach',jointBy:'Joint assessment of {n} coaches',teamPdf:'Team report as PDF',teamRep:'Team report',nEval:'{n} players evaluated',allCrit:'All criteria (average)',teamLeg:'Green = strongest points of the team · orange = training focus · dashed line = previous evaluation',teamDisc:'Team average · coach assessment, not a measurement. Contains no data of individual players.',keyHintC:'Tip: click a player and use keys 1–5 (0 = not seen). Arrows ↑↓ to move.',emSp:'Per player',emCr:'Per criterion',critSel:'Criterion',crProg:'{a} of {b} players filled in',nextCrit:'Next criterion',carryB:'Copy previous scores',carryX:'Then you only change what has changed.',carryN:'{n} scores copied from last time (dashed). Click the right score to confirm, or confirm all at once.',carryAll:'Confirm all',carryCrit:'Copy previous scores for players without a score',carryTag:'copied',svConvert:'New: team files now end in .groei. Choose once where to save it, for example in the same place. After that you no longer need the old .json file.',teamFile:'Team file',svMissing:'Your team file could not be found. Maybe it was moved or renamed. Choose where to save it.',svDenied:'Without permission the tool cannot update your file. Choose where to save it.',svAgain:'Click Save once more to choose where to save the file.',svDl:'Saved in your Downloads folder.',svDlTip:'Tip: in Chrome or Edge the same file is updated every time.',tabsS:['Start','Team','Card','Evaluate','Settings'],teamThema:'Team by theme',coachOnly:'coaches only',omsNote:'B+→B- = transition after losing the ball, B-→B+ = after winning it.',moreM:'More',progT:'{a} of {b} players evaluated',moreT:'More details',posShort:'Positions',goalsShort:'Goals',keyHint:'Tip: click a criterion and use keys 1–5 (0 = not seen). Arrows ↑↓ to move.',opsAvail:'Available for {a} of {b} matches',colTr:'Training',colWd:'Played',rights:'All rights reserved',aboutL:'About this tool',lic1:'Coaches of KSC OLVE may use this tool freely and share it within the club.',lic2:'Without written permission from the author it is not allowed to:',lic3:'modify the tool or the code, or reuse parts of it;',lic4:'sell the tool or charge for it;',lic5:'pass it on to, or use it in, other clubs.',lic6:'Includes jsPDF 2.5.2 (MIT licence).',backStart:'Back to start',pdfOne:'Player card',pdfMany:'Player cards',impExFile:'Example player list',critT:'Evaluation criteria',savedShort:'Saved',sbText:'Your changes are not in your file yet.',stTip:'Click to save (Ctrl+S)',opsH:'Players from Opstelling',opsB:'Get players from Opstelling',opsPN:'Pulls the players and their positions from your Opstelling file, so you don’t have to type the names. The matches show under Evaluate how often you saw a player in a match.',opsCur:'Linked: {n} matches',opsAtt:'Get players from Opstelling',opsUpd:'Read Opstelling again',rbL:'Evaluation',rbOld:'Earlier',rbNew:'New evaluation',rbFirst:'Start your first evaluation',rbNow:'You are evaluating',rbDay:'Pick a day',rbCancel:'Cancel',tabs:['Start','Team','Player card','Evaluate','Settings'],load:'Load',save:'Save',unsaved:'Unsaved changes',savedAt:'Saved in',noFile:'Not saved to a file yet',moment:'Evaluation',none:'No evaluations',team:'Team overview',strong:'Team strengths',focus:'Team training focus',all:'All players',sort:'Sort by',name:'Name',total:'Total',growth:'Progress',notCount:'not counted',totNote:'Total = average of the sections that count. Physical does not count towards the total by default (can be changed in Settings). Click a name to open the player card.',bestGrowth:'Most progress',growthEmpty:'Appears once there is a second evaluation.',positions:'Positions in the team',mainPos:'Bold = main position.',noEval:'No evaluations for this month yet.',startEval:'Start evaluating',noPlayers:'No players yet. Add them in Settings.',of:'of',notYet:'has no evaluation yet for',evalNow:'Evaluate now',noPos:'No positions yet',att:'Training attendance',prev:'previous',dashed:'dashed line',strengths:'Strengths',work:'Work points',advice:'Coach’s advice',noAdvice:'No advice yet.',copy:'Copy as text',copied:'Copied.',copyFail:'Copy failed.',print:'Print',pdfSave:'Save PDF',pdfAll:'All cards as PDF',privPot:'Coaches only · Performance vs potential',notInTotal:'Not counted in the total',evalTitle:'Evaluate',player:'Player',filled:'criteria filled in',newMoment:'New evaluation: pick a day',add:'Add',posTitle:'Positions (max. 3, in order)',attUnit:'% of training sessions (e.g. from Twizzit)',pot:'Performance vs potential',potNote:'Does the player perform as he can? 3 = as expected, higher = above. Coaches only, not counted.',adviceHint:'2 strengths and 1 or 2 concrete work points.',nextPlayer:'Next player',converted:'converted',settings:'Settings',teamData:'Team details',club:'Club',teamName:'Team',category:'Category',season:'Season',trainer:'Coach',players:'Players',addPlayer:'Add player',namePh:'Surname First name',archive:'Archive',restore:'Restore',archived:'Archived players',archivedNote:'Archived players disappear from the lists; their history stays in the file.',moments:'Evaluations',remove:'Delete',sections:'Sections and criteria',countsTotal:'counts in total',addCrit:'Add criterion',critName:'Name',critShort:'Short name (table)',critDesc:'Description',addSection:'Add section',sectionName:'Section name',file:'File',newTeam:'New empty team',csv:'Export to Excel (CSV)',confirmDel:'Delete this? Scores already given will no longer be shown.',confirmNew:'Start a new empty team? Save your current file first.',confirmMoment:'Delete this evaluation and all its scores?',loadErr:'This is not a valid evaluation file.',loaded:'File loaded',exists:'Already exists',fileNote:'Save puts everything in one team file per season. Later, open it via Start → Open my team. The browser also keeps your work in between, but that is not a backup.',restored:'Your last work was restored from the browser.',lastMoment:'Pick an evaluation first or create one under Evaluate.',lowAttT:'Low training attendance',lowAttX:'Less than 60% training attendance in this period. Training regularly is important to keep growing. The coach also saw this player less, so this evaluation is less complete.',teamSec:'Team by section',teamCrit:'Team by criterion',legTop:'green = strongest points',legLow:'orange = training focus',tplSave:'Create template',tplNote:'A template contains only the sections and criteria, without players or evaluations. Give it to other coaches: they open it via Start → Open my team and start right away with your criteria.',tplDone:'Template saved (sections and criteria only).',tplLoaded:'Template loaded. Fill in the team details below and add your players. Then save with Save.',scaleL:['Beginning','Developing','On track','Strong','Outstanding'],scaleT:'What the scores mean',disc:'This card is the coach’s assessment at this moment, not a measurement.',covT:'What did you see in this period?',covTr:'Training',covWd:'Matches',covTrO:['—','All sessions','Part of them (e.g. once a week)','Rarely'],covWdO:['—','(Almost) all','Some','None'],covOv:'Other coaches consulted (names)',covNote:'Every look counts. The card simply shows what you saw.',covPl:'Discussed with other coach(es)',limT:'Seen during',limTr:['','all sessions','part of the sessions','rarely at training'],limWd:['','(almost) all matches','some matches','no matches'],limOv:'Completed with input from ',limOvD:'other coaches',limNo:'Also rely on the other coaches.',ng:'Not seen',ngS:'not seen',covReq:'First step: mark what you saw in this period. Then the players appear.',impBtn:'Import from Excel/CSV',impEx:'Example file',impNote:'Columns: First name, Last name and optionally birth quarter (T1–T4) or date of birth. The first row may be a header.',impDone:'{a} player(s) added',impSkip:'{b} skipped (already existed or empty)',impErr:'This file could not be read. Use .xlsx or .csv with two columns.',impH:['First name','Last name'],fn:'First name',ln:'Last name',kw:'Birth quarter',kwNote:'Players born early in the year (T1) are often further in their development than players born late in the year (T4). Keep this in mind, especially for physical.',goalsT:'Goals for the next period',goalPh:'e.g. pass more with the left foot',prevGoals:'Goals from last time',gSt:['Achieved','Partly','Not yet'],opsT:'Matches',opsPlayed:'{a} of {b} played',opsAbs:'Absent',opsSt:{ziek:'ill',geblesseerd:'injured',eigen:'personal reason',geschorst:'suspended',trainer:'coach’s choice'},opsNone:'No matches in this period.',opsPriv:'Coaches only',opsDone:'Opstelling loaded: {m} matches, {k} players matched, {n} new players.',opsFrom:'from Opstelling',pairT:'Match players',pairNote:'These names were not recognised automatically. Choose who they belong to.',pairNew:'Add new player',pairSkip:'Skip',pairOk:'Confirm',t2T:'Another coach’s evaluation',t2Note:'Load the team file of a colleague who evaluated the same players with the same template. Scores are averaged per criterion; ‘Not seen’ does not count.',t2Load:'Open another coach’s file',t2By:'Evaluation by 2 coaches',t2Only:'Evaluation by',t2Loaded:'Evaluation by {n} loaded: {k} players matched.',t2Cur:'Loaded: evaluation by {n}',t2Diff:'Large differences between coaches',t2DiffNote:'2 points or more apart. Coaches only, to discuss together.',t2None:'No large differences.',t2Err:'This is not a team file of the player evaluation.',goalLib:'Goals',goalLibNote:'These goals appear in the drop-down under Evaluate. Add your own; they are saved in the team file and in the template.',goalSug:'Suggested (this player’s work points)',goalFree:'Own text…',goalNone:'— Choose a goal —',goalAdd:'Add goal',goalCrit:'Criterion',goalText:'New goal',goalOwn:'own',wTitle:'Welcome',wSub:'What would you like to do?',wNew:'Start a new team',wNewS:'Ready in 2 minutes: team name, players and go. The criteria are already set up.',wOpen:'Open my team',wOpenS:'Open the team file you saved before.',wDemo:'See an example',wDemoS:'See right away how it works, with a fictional team. Nothing is saved.',wCont:'Continue with',wContS:'Last worked on',wHome:'Start screen',demoBar:'This is an example with fictional players. Nothing is saved.',demoStart:'Start your own team',demoClose:'Close example',demoNoSave:'Nothing is saved in the example. Start your own team to save.',nzT:'New team',nz1:'Your team',nz2:'Your players',nz2S:'Paste or type the names, one per line: First name Last name. You can copy them from Twizzit, WhatsApp or Excel.',nz2P:'Lucas Maes\nNoah Janssens\n…',nz3:'Start',nz3S:'The 21 criteria and the goals are already set up. You can change them later in Settings.',nzGo:'Start first evaluation',nzImp:'or import from Excel/CSV',nzCount:'{n} players',nzNeed:'Fill in at least a team name or one player.',nzReplace:'Your current team will be closed. Did you save it with Save?',advT:'Advanced',advS:'Second coach, template, export, goals and criteria',nextEval:'Start your first evaluation',nextPlayers:'Add players',scale:'Scale 1–5',startBtn:'Start evaluation',dayHint:'Saved per month. Picking a day in a month that already exists continues that evaluation.'}};
+nl:{defAsk:'Er zijn 4 nieuwe verdedigende criteria: 1v1 verdedigend, druk zetten, verdedigend positiespel en onderscheppen & anticiperen. Toevoegen aan deze ploeg? Eerdere evaluaties blijven zoals ze zijn.',opsEval:'Wedstrijden in deze periode: {a} van {b} gespeeld (uit Opstelling).',ihT:'Zet Spelersevaluatie op je beginscherm',ih1:'Tik op {i} <b>Deel</b>.',ih2:'Kies <b>Zet op beginscherm</b>. Niet te zien? Scrol naar beneden.',ih3:'Tik op <b>Voeg toe</b>.',ihN:'Daarna open je Spelersevaluatie met het icoon, ook zonder internet. Zie je het deel-icoon niet? Open deze pagina eerst in Safari.',ihTm:'Zet Spelersevaluatie in je Dock',ihM:'Kies in Safari <b>Archief › Voeg toe aan Dock</b>. Daarna open je Spelersevaluatie als app, ook zonder internet.',ihX:'Niet nu',doneL:'Klaar',impHow:'Hoe moet het bestand eruitzien?',tapEdit:'Tik op een naam of op de posities om ze aan te passen.',kwS:'Kwartaal',title:'Spelersevaluatie',demoShort:'Voorbeeld · er wordt niets bewaard',closeL:'Sluiten',instL:'Installeren als app',instX:'Met een eigen icoon; .groei-bestanden openen dan met dubbelklik.',localNote:'De tool verstuurt niets naar internet. Je bestanden bewaar je waar je zelf kiest.',manualL:'Handleiding (PDF)',offlineL:'Lokale versie (zip)',mgT:'Evaluaties van meerdere trainers samenvoegen',mgB:'Bestanden van andere trainers kiezen',mgNote:'Kies één of meer ploegbestanden (.groei) van andere trainers van deze ploeg. De tool maakt een nieuw bestand met het gemiddelde per criterium; ‘Niet gezien’ telt niet mee. Advies, doelen, aanwezigheid en potentieel komen uit jouw bestand. De originele bestanden blijven ongewijzigd.',mgIs:'Dit is al een samengevoegd bestand. Wil je opnieuw samenvoegen? Open dan eerst je eigen ploegbestand.',mgDone:'Samengevoegd bestand gemaakt met {n} trainers. Kies waar je het bewaart. Je eigen bestand blijft ongewijzigd.',mgBad:'{n} bestand(en) overgeslagen (geen ploegbestand).',mgUnm:'Niet gekoppeld (andere schrijfwijze?)',mgBan:'Samengevoegd bestand · gezamenlijke inschatting van {n} trainers: {t} · {d}. Iets gewijzigd? Voeg opnieuw samen vanuit je eigen bestand.',mgSuffix:'gemiddelde',mgMe:'Hoofdtrainer',mgTr:'Trainer',jointBy:'Gezamenlijke inschatting van {n} trainers',teamPdf:'Ploegrapport als PDF',teamRep:'Ploegrapport',nEval:'{n} spelers geëvalueerd',allCrit:'Alle criteria (gemiddelde)',teamLeg:'Groen = sterkste punten van de ploeg · oranje = trainingsfocus · stippellijn = vorige evaluatie',teamDisc:'Gemiddelde van de ploeg · inschatting van de trainer, geen meting. Bevat geen gegevens van individuele spelers.',keyHintC:'Tip: klik op een speler en gebruik de toetsen 1–5 (0 = niet gezien). Pijltjes ↑↓ om te bewegen.',emSp:'Per speler',emCr:'Per criterium',critSel:'Criterium',crProg:'{a} van {b} spelers ingevuld',nextCrit:'Volgend criterium',carryB:'Neem vorige scores over',carryX:'Je past daarna alleen aan wat veranderd is.',carryN:'{n} scores overgenomen van de vorige keer (gestippeld). Klik op de juiste score om te bevestigen, of bevestig alles in één keer.',carryAll:'Alles bevestigen',carryCrit:'Vorige scores overnemen voor wie nog niets heeft',carryTag:'overgenomen',svConvert:'Nieuw: ploegbestanden eindigen voortaan op .groei. Kies één keer waar je het wilt bewaren, bijvoorbeeld op dezelfde plaats. Het oude .json-bestand heb je daarna niet meer nodig.',teamFile:'Ploegbestand',svMissing:'Je ploegbestand werd niet meer gevonden. Misschien is het verplaatst of hernoemd. Kies waar je het wilt bewaren.',svDenied:'Zonder toestemming kan de tool je bestand niet bijwerken. Kies waar je het wilt bewaren.',svAgain:'Klik nog een keer op Opslaan om te kiezen waar je het bestand bewaart.',svDl:'Opgeslagen in je map Downloads.',svDlTip:'Tip: in Chrome of Edge wordt telkens hetzelfde bestand bijgewerkt.',tabsS:['Start','Ploeg','Kaart','Evalueren','Instellingen'],teamThema:'Ploeg per thema',coachOnly:'alleen voor trainers',omsNote:'B+→B- = omschakelen bij balverlies, B-→B+ = omschakelen bij balwinst.',moreM:'Meer',progT:'{a} van {b} spelers geëvalueerd',moreT:'Meer details',posShort:'Posities',goalsShort:'Doelen',keyHint:'Tip: klik op een criterium en gebruik de toetsen 1–5 (0 = niet gezien). Pijltjes ↑↓ om te bewegen.',opsAvail:'Beschikbaar voor {a} van {b} wedstrijden',colTr:'Training',colWd:'Gespeeld',rights:'Alle rechten voorbehouden',aboutL:'Over deze tool',lic1:'Trainers van KSC OLVE mogen deze tool vrij gebruiken en binnen de club delen.',lic2:'Zonder schriftelijke toestemming van de auteur is het niet toegestaan om:',lic3:'de tool of de code aan te passen of delen ervan te hergebruiken;',lic4:'de tool te verkopen of er geld voor te vragen;',lic5:'de tool door te geven aan of te gebruiken in andere clubs.',lic6:'Bevat jsPDF 2.5.2 (MIT-licentie).',backStart:'Terug naar start',pdfOne:'Spelerskaart',pdfMany:'Spelerskaarten',impExFile:'Voorbeeld spelerslijst',critT:'Evaluatiecriteria',savedShort:'Opgeslagen',sbText:'Je wijzigingen staan nog niet in je bestand.',stTip:'Klik om op te slaan (Ctrl+S)',opsH:'Spelers uit Opstelling',opsB:'Spelers uit Opstelling halen',opsPN:'Haalt de spelers en hun posities uit je Opstelling-bestand, zodat je de namen niet zelf hoeft te typen. De wedstrijden tonen bij Evalueren hoe vaak je een speler in een wedstrijd zag.',opsCur:'Gekoppeld: {n} wedstrijden',opsAtt:'Spelers uit Opstelling halen',opsUpd:'Opstelling opnieuw inlezen',rbL:'Evaluatie',rbOld:'Eerdere',rbNew:'Nieuwe evaluatie',rbFirst:'Start je eerste evaluatie',rbNow:'Je evalueert',rbDay:'Kies een dag',rbCancel:'Annuleren',tabs:['Start','Ploeg','Spelerskaart','Evalueren','Instellingen'],load:'Laden',save:'Opslaan',unsaved:'Niet opgeslagen wijzigingen',savedAt:'Opgeslagen in',noFile:'Nog niet in een bestand opgeslagen',moment:'Evaluatiemoment',none:'Geen evaluatiemoment',team:'Ploegoverzicht',strong:'Sterk als ploeg',focus:'Trainingsfocus voor de ploeg',all:'Alle spelers',sort:'Sorteren op',name:'Naam',total:'Totaal',growth:'Vooruitgang',notCount:'telt niet mee',totNote:'Totaal = gemiddelde van de secties die meetellen. Fysiek telt standaard niet mee in het totaal (aan te passen in Instellingen). Klik op een naam voor de spelerskaart.',bestGrowth:'Grootste vooruitgang',growthEmpty:'Verschijnt zodra er een tweede evaluatiemoment is.',positions:'Posities in de ploeg',mainPos:'Vet = hoofdpositie.',noEval:'Nog geen evaluaties voor dit moment.',startEval:'Begin met evalueren',noPlayers:'Nog geen spelers. Voeg ze toe bij Instellingen.',of:'van',notYet:'heeft nog geen evaluatie voor',evalNow:'Nu evalueren',noPos:'Nog geen posities ingevuld',att:'Aanwezig op training',prev:'vorige',dashed:'stippellijn',strengths:'Sterke punten',work:'Werkpunten',advice:'Advies van de trainer',noAdvice:'Nog geen advies.',copy:'Kopieer als tekst',copied:'Gekopieerd.',copyFail:'Kopiëren lukte niet.',print:'Afdrukken',pdfSave:'PDF opslaan',pdfAll:'Alle kaarten als PDF',privPot:'Alleen voor trainers · Prestatie t.o.v. potentieel',notInTotal:'Telt niet mee in het totaal',evalTitle:'Evalueren',player:'Speler',filled:'criteria ingevuld',newMoment:'Nieuwe evaluatie: kies een dag',add:'Toevoegen',posTitle:'Posities (max. 3, in volgorde)',attUnit:'% van de trainingen (bv. uit Twizzit)',pot:'Prestatie t.o.v. potentieel',potNote:'Presteert de speler zoals hij kan? 3 = zoals verwacht, hoger = boven verwachting. Alleen voor trainers, telt niet mee.',adviceHint:'2 sterke punten en 1 à 2 concrete werkpunten.',nextPlayer:'Volgende speler',converted:'omgezet',settings:'Instellingen',teamData:'Ploeggegevens',club:'Club',teamName:'Ploeg',category:'Categorie',season:'Seizoen',trainer:'Trainer',players:'Spelers',addPlayer:'Speler toevoegen',namePh:'Achternaam Voornaam',archive:'Archiveren',restore:'Terugzetten',archived:'Gearchiveerde spelers',archivedNote:'Gearchiveerde spelers verdwijnen uit de lijsten; hun historiek blijft in het bestand.',moments:'Evaluatiemomenten',remove:'Verwijderen',sections:'Secties en criteria',countsTotal:'telt mee in totaal',addCrit:'Criterium toevoegen',critName:'Naam',critShort:'Korte naam (tabel)',critDesc:'Omschrijving',addSection:'Sectie toevoegen',sectionName:'Naam van de sectie',file:'Bestand',newTeam:'Nieuwe lege ploeg',csv:'Exporteer naar Excel (CSV)',confirmDel:'Zeker verwijderen? Ingevulde scores worden niet meer getoond.',confirmNew:'Een nieuwe lege ploeg starten? Bewaar eerst je huidige bestand.',confirmMoment:'Dit evaluatiemoment en alle evaluaties ervan verwijderen?',loadErr:'Dit bestand is geen geldig evaluatiebestand.',loaded:'Bestand geladen',exists:'Bestaat al',fileNote:'Opslaan bewaart alles in één ploegbestand per seizoen. Later open je het via Start → Mijn ploeg openen. De browser bewaart ook tussentijds, maar dat is geen back-up.',restored:'Je laatste werk is hersteld uit de browser.',lastMoment:'Kies eerst een evaluatiemoment of maak er een bij Evalueren.',sample:'',lowAttT:'Weinig aanwezig op training',lowAttX:'Minder dan 60% aanwezig op training in deze periode. Regelmatig trainen is belangrijk om te blijven groeien. De trainer kon deze speler ook minder zien, dus deze evaluatie is minder volledig.',teamSec:'Ploeg per sectie',teamCrit:'Ploeg per criterium',legTop:'groen = sterkste punten',legLow:'oranje = trainingsfocus',tplSave:'Sjabloon maken',tplNote:'Een sjabloon bevat alleen de secties en criteria, zonder spelers of evaluaties. Geef het aan andere trainers: zij openen het via Start → Mijn ploeg openen en beginnen meteen met jouw criteria.',tplDone:'Sjabloon opgeslagen (alleen secties en criteria).',tplLoaded:'Sjabloon geladen. Vul hieronder de ploeggegevens in en voeg je spelers toe. Bewaar daarna met Opslaan.',scaleL:['Beginnend','In ontwikkeling','Op niveau','Sterk','Uitblinker'],scaleT:'Betekenis van de scores',disc:'Deze kaart is de inschatting van de trainer op dit moment, geen meting.',covT:'Wat heb jij gezien in deze periode?',covTr:'Trainingen',covWd:'Wedstrijden',covTrO:['—','Alle trainingen','Een deel (bv. 1 keer per week)','Zelden'],covWdO:['—','(Bijna) alle','Soms','Niet'],covOv:'Andere trainers geraadpleegd (namen)',covNote:'Elke blik telt. De kaart vermeldt gewoon wat je zag.',covPl:'Besproken met andere trainer(s)',limT:'Gezien tijdens',limTr:['','alle trainingen','een deel van de trainingen','zelden op training'],limWd:['','(bijna) alle wedstrijden','sommige wedstrijden','geen wedstrijden'],limOv:'Aangevuld met de inschatting van ',limOvD:'andere trainers',limNo:'Steun ook op de inschatting van andere trainers.',ng:'Niet gezien',ngS:'niet gezien',covReq:'Eerste stap: duid aan wat je in deze periode hebt gezien. Daarna verschijnen de spelers.',impBtn:'Importeer uit Excel/CSV',impEx:'Voorbeeldbestand',impNote:'Kolommen: Voornaam, Achternaam en optioneel geboortekwartaal (T1–T4) of geboortedatum. De eerste rij mag een kop zijn.',impDone:'{a} speler(s) toegevoegd',impSkip:'{b} overgeslagen (bestonden al of leeg)',impErr:'Dit bestand kon niet gelezen worden. Gebruik .xlsx of .csv met twee kolommen.',impH:['Voornaam','Achternaam'],fn:'Voornaam',ln:'Achternaam',kw:'Geboortekwartaal',kwNote:'Spelers geboren vroeg in het jaar (T1) zijn vaak verder in hun ontwikkeling dan spelers van het einde van het jaar (T4). Hou daar rekening mee, vooral bij fysiek.',goalsT:'Doelen voor de volgende periode',goalPh:'bv. vaker met links passen',prevGoals:'Doelen van de vorige keer',gSt:['Gehaald','Deels','Nog niet'],opsT:'Wedstrijden',opsPlayed:'{a} van {b} gespeeld',opsAbs:'Afwezig',opsSt:{ziek:'ziek',geblesseerd:'geblesseerd',eigen:'persoonlijke reden',geschorst:'geschorst',trainer:'keuze trainer'},opsNone:'Geen wedstrijden in deze periode.',opsPriv:'Alleen voor trainers',opsDone:'Opstelling geladen: {m} wedstrijden, {k} spelers gekoppeld, {n} nieuwe spelers.',opsFrom:'uit Opstelling',pairT:'Spelers koppelen',pairNote:'Deze namen werden niet automatisch herkend. Kies bij wie ze horen.',pairNew:'Nieuwe speler toevoegen',pairSkip:'Overslaan',pairOk:'Bevestigen',t2T:'Evaluatie van een andere trainer',t2Note:'Laad het ploegbestand van een collega die dezelfde spelers evalueerde, met hetzelfde sjabloon. De scores worden per criterium gemiddeld; ‘Niet gezien’ telt niet mee.',t2Load:'Bestand van andere trainer openen',t2By:'Evaluatie door 2 trainers',t2Only:'Evaluatie door',t2Loaded:'Evaluatie van {n} geladen: {k} spelers gekoppeld.',t2Cur:'Geladen: evaluatie van {n}',t2Diff:'Grote verschillen tussen trainers',t2DiffNote:'2 punten of meer verschil. Alleen voor trainers, om samen te bespreken.',t2None:'Geen grote verschillen.',t2Err:'Dit is geen ploegbestand van de spelersevaluatie.',goalLib:'Doelen',goalLibNote:'Deze doelen verschijnen in de keuzelijst bij Evalueren. Voeg je eigen doelen toe; ze worden bewaard in het ploegbestand en in het sjabloon.',goalSug:'Voorgesteld (werkpunten van deze speler)',goalFree:'Eigen tekst…',goalNone:'— Kies een doel —',goalAdd:'Doel toevoegen',goalCrit:'Criterium',goalText:'Nieuw doel',goalOwn:'eigen',wTitle:'Welkom',wSub:'Wat wil je doen?',wNew:'Nieuwe ploeg starten',wNewS:'In 2 minuten klaar: ploegnaam, spelers en starten. De criteria staan al klaar.',wOpen:'Mijn ploeg openen',wOpenS:'Open het ploegbestand dat je eerder bewaarde.',wDemo:'Bekijk een voorbeeld',wDemoS:'Zie meteen hoe het werkt, met een fictieve ploeg. Er wordt niets bewaard.',wCont:'Verder met',wContS:'Laatst gewerkt',wHome:'Startscherm',demoBar:'Dit is een voorbeeld met fictieve spelers. Er wordt niets bewaard.',demoStart:'Start je eigen ploeg',demoClose:'Voorbeeld sluiten',demoNoSave:'In het voorbeeld wordt niets bewaard. Start je eigen ploeg om op te slaan.',nzT:'Nieuwe ploeg',nz1:'Je ploeg',nz2:'Je spelers',nz2S:'Plak of typ de namen, één per regel: Voornaam Achternaam. Je kan ze kopiëren uit Twizzit, WhatsApp of Excel.',nz2P:'Lucas Maes\nNoah Janssens\n…',nz3:'Starten',nz3S:'De 25 criteria en de doelen staan al klaar. Je kan ze later aanpassen in Instellingen.',nzGo:'Start eerste evaluatie',nzImp:'of importeer uit Excel/CSV',nzCount:'{n} spelers',nzNeed:'Vul minstens een ploegnaam of één speler in.',nzReplace:'Je huidige ploeg wordt gesloten. Heb je die bewaard met Opslaan?',advT:'Geavanceerd',advS:'Tweede trainer, sjabloon, export, doelen en criteria aanpassen',nextEval:'Start je eerste evaluatie',nextPlayers:'Spelers toevoegen',scale:'Schaal 1–5',startBtn:'Start evaluatie',dayHint:'Wordt bewaard per maand. Kies je een dag in een maand die al bestaat, dan ga je verder met die evaluatie.'},
+es:{defAsk:'Hay 4 criterios defensivos nuevos: 1v1 defensivo, presionar, posición defensiva y anticipar e interceptar. ¿Añadirlos a este equipo? Las evaluaciones anteriores no cambian.',opsEval:'Partidos en este periodo: {a} de {b} jugados (de Opstelling).',ihT:'Pon Spelersevaluatie en tu pantalla de inicio',ih1:'Toca {i} <b>Compartir</b>.',ih2:'Elige <b>Añadir a pantalla de inicio</b>. ¿No aparece? Desliza hacia abajo.',ih3:'Toca <b>Añadir</b>.',ihN:'Después abres Spelersevaluatie con el icono, también sin internet. ¿No ves el icono de compartir? Abre primero esta página en Safari.',ihTm:'Pon Spelersevaluatie en tu Dock',ihM:'En Safari elige <b>Archivo › Añadir al Dock</b>. Después abres Spelersevaluatie como app, también sin internet.',ihX:'Ahora no',doneL:'Listo',impHow:'¿Cómo debe ser el archivo?',tapEdit:'Toca un nombre o las posiciones para cambiarlos.',kwS:'Trimestre',title:'Evaluación de jugadores',demoShort:'Ejemplo · no se guarda nada',closeL:'Cerrar',instL:'Instalar como app',instX:'Con su propio icono; los archivos .groei se abren con doble clic.',localNote:'La herramienta no envía nada a internet. Tus archivos los guardas donde tú elijas.',manualL:'Manual (PDF, en neerlandés)',offlineL:'Versión local (zip)',mgT:'Juntar evaluaciones de varios entrenadores',mgB:'Elegir archivos de otros entrenadores',mgNote:'Elige uno o más archivos del equipo (.groei) de otros entrenadores de este equipo. La herramienta crea un archivo nuevo con la media por criterio; ‘No visto’ no cuenta. Consejo, objetivos, asistencia y potencial vienen de tu archivo. Los archivos originales no cambian.',mgIs:'Este ya es un archivo combinado. ¿Quieres volver a juntar? Abre primero tu propio archivo del equipo.',mgDone:'Archivo combinado creado con {n} entrenadores. Elige dónde guardarlo. Tu propio archivo no cambia.',mgBad:'{n} archivo(s) omitido(s) (no es un archivo de equipo).',mgUnm:'Sin emparejar (¿otra forma de escribir?)',mgBan:'Archivo combinado · valoración conjunta de {n} entrenadores: {t} · {d}. ¿Algo cambió? Vuelve a juntar desde tu propio archivo.',mgSuffix:'media',mgMe:'Entrenador principal',mgTr:'Entrenador',jointBy:'Valoración conjunta de {n} entrenadores',teamPdf:'Informe del equipo en PDF',teamRep:'Informe del equipo',nEval:'{n} jugadores evaluados',allCrit:'Todos los criterios (media)',teamLeg:'Verde = puntos más fuertes del equipo · naranja = foco de entrenamiento · línea discontinua = evaluación anterior',teamDisc:'Media del equipo · valoración del entrenador, no una medición. No contiene datos de jugadores individuales.',keyHintC:'Consejo: haz clic en un jugador y usa las teclas 1–5 (0 = no visto). Flechas ↑↓ para moverte.',emSp:'Por jugador',emCr:'Por criterio',critSel:'Criterio',crProg:'{a} de {b} jugadores rellenados',nextCrit:'Siguiente criterio',carryB:'Copiar las notas anteriores',carryX:'Después solo cambias lo que ha cambiado.',carryN:'{n} notas copiadas de la vez anterior (con línea discontinua). Haz clic en la nota correcta para confirmarla, o confírmalo todo de una vez.',carryAll:'Confirmar todo',carryCrit:'Copiar las notas anteriores para quien aún no tiene',carryTag:'copiada',svConvert:'Novedad: los archivos del equipo terminan ahora en .groei. Elige una vez dónde guardarlo, por ejemplo en el mismo sitio. Después ya no necesitas el archivo .json antiguo.',teamFile:'Archivo del equipo',svMissing:'No se encontró tu archivo del equipo. Quizás se movió o se cambió de nombre. Elige dónde quieres guardarlo.',svDenied:'Sin permiso, la herramienta no puede actualizar tu archivo. Elige dónde quieres guardarlo.',svAgain:'Haz clic otra vez en Guardar para elegir dónde guardar el archivo.',svDl:'Guardado en tu carpeta de Descargas.',svDlTip:'Consejo: en Chrome o Edge se actualiza siempre el mismo archivo.',tabsS:['Inicio','Equipo','Ficha','Evaluar','Ajustes'],teamThema:'Equipo por tema',coachOnly:'solo para entrenadores',omsNote:'B+→B- = transición tras pérdida, B-→B+ = transición tras recuperación.',moreM:'Más',progT:'{a} de {b} jugadores evaluados',moreT:'Más detalles',posShort:'Posiciones',goalsShort:'Objetivos',keyHint:'Consejo: haz clic en un criterio y usa las teclas 1–5 (0 = no visto). Flechas ↑↓ para moverte.',opsAvail:'Disponible para {a} de {b} partidos',colTr:'Entreno',colWd:'Jugados',rights:'Todos los derechos reservados',aboutL:'Sobre esta herramienta',lic1:'Los entrenadores de KSC OLVE pueden usar esta herramienta libremente y compartirla dentro del club.',lic2:'Sin permiso por escrito del autor no está permitido:',lic3:'modificar la herramienta o el código, ni reutilizar partes de él;',lic4:'vender la herramienta o cobrar por ella;',lic5:'pasarla a otros clubes o usarla en ellos.',lic6:'Incluye jsPDF 2.5.2 (licencia MIT).',backStart:'Volver al inicio',pdfOne:'Ficha',pdfMany:'Fichas',impExFile:'Ejemplo lista de jugadores',critT:'Criterios de evaluación',savedShort:'Guardado',sbText:'Tus cambios todavía no están en tu archivo.',stTip:'Haz clic para guardar (Ctrl+S)',opsH:'Jugadores de Opstelling',opsB:'Traer jugadores de Opstelling',opsPN:'Trae los jugadores y sus posiciones de tu archivo de Opstelling, para no tener que escribir los nombres. Los partidos muestran en Evaluar cuántas veces viste a un jugador en un partido.',opsCur:'Vinculado: {n} partidos',opsAtt:'Traer jugadores de Opstelling',opsUpd:'Volver a leer Opstelling',rbL:'Evaluación',rbOld:'Anteriores',rbNew:'Nueva evaluación',rbFirst:'Empieza tu primera evaluación',rbNow:'Estás evaluando',rbDay:'Elige un día',rbCancel:'Cancelar',tabs:['Inicio','Equipo','Ficha del jugador','Evaluar','Ajustes'],load:'Cargar',save:'Guardar',unsaved:'Cambios sin guardar',savedAt:'Guardado en',noFile:'Aún no guardado en un archivo',moment:'Evaluación',none:'Sin evaluaciones',team:'Resumen del equipo',strong:'Fuerte como equipo',focus:'Enfoque de entrenamiento del equipo',all:'Todos los jugadores',sort:'Ordenar por',name:'Nombre',total:'Total',growth:'Progreso',notCount:'no cuenta',totNote:'Total = media de las secciones que cuentan. El físico no cuenta por defecto en el total (se puede cambiar en Ajustes). Haz clic en un nombre para ver su ficha.',bestGrowth:'Mayor progreso',growthEmpty:'Aparece cuando haya una segunda evaluación.',positions:'Posiciones en el equipo',mainPos:'Negrita = posición principal.',noEval:'Todavía no hay evaluaciones en este mes.',startEval:'Empieza a evaluar',noPlayers:'Aún no hay jugadores. Añádelos en Ajustes.',of:'de',notYet:'todavía no tiene evaluación en',evalNow:'Evaluar ahora',noPos:'Sin posiciones',att:'Asistencia a entrenos',prev:'anterior',dashed:'línea discontinua',strengths:'Puntos fuertes',work:'Puntos a mejorar',advice:'Consejo del entrenador',noAdvice:'Sin consejo todavía.',copy:'Copiar como texto',copied:'Copiado.',copyFail:'No se pudo copiar.',print:'Imprimir',pdfSave:'Guardar PDF',pdfAll:'Todas las fichas en PDF',privPot:'Solo para entrenadores · Rendimiento frente a su potencial',notInTotal:'No cuenta en el total',evalTitle:'Evaluar',player:'Jugador',filled:'criterios rellenados',newMoment:'Nueva evaluación: elige un día',add:'Añadir',posTitle:'Posiciones (máx. 3, en orden)',attUnit:'% de los entrenamientos (p. ej. de Twizzit)',pot:'Rendimiento frente a su potencial',potNote:'¿Rinde el jugador según lo que puede? 3 = como se espera, más alto = por encima. Solo para entrenadores, no cuenta.',adviceHint:'2 puntos fuertes y 1 o 2 puntos concretos a mejorar.',nextPlayer:'Siguiente jugador',converted:'convertido',settings:'Ajustes',teamData:'Datos del equipo',club:'Club',teamName:'Equipo',category:'Categoría',season:'Temporada',trainer:'Entrenador',players:'Jugadores',addPlayer:'Añadir jugador',namePh:'Apellido Nombre',archive:'Archivar',restore:'Recuperar',archived:'Jugadores archivados',archivedNote:'Los jugadores archivados desaparecen de las listas; su historial se queda en el archivo.',moments:'Evaluaciones',remove:'Eliminar',sections:'Secciones y criterios',countsTotal:'cuenta en el total',addCrit:'Añadir criterio',critName:'Nombre',critShort:'Nombre corto (tabla)',critDesc:'Descripción',addSection:'Añadir sección',sectionName:'Nombre de la sección',file:'Archivo',newTeam:'Nuevo equipo vacío',csv:'Exportar a Excel (CSV)',confirmDel:'¿Seguro que quieres eliminarlo? Las notas ya puestas dejarán de mostrarse.',confirmNew:'¿Empezar un equipo vacío? Guarda antes tu archivo actual.',confirmMoment:'¿Eliminar esta evaluación y todas sus notas?',loadErr:'Este archivo no es un archivo de evaluación válido.',loaded:'Archivo cargado',exists:'Ya existe',fileNote:'Guardar pone todo en un archivo de equipo por temporada. Más tarde lo abres desde Inicio → Abrir mi equipo. El navegador también guarda mientras trabajas, pero no es una copia de seguridad.',restored:'Se ha recuperado tu último trabajo del navegador.',lastMoment:'Elige primero una evaluación o crea una en Evaluar.',lowAttT:'Poca asistencia a entrenos',lowAttX:'Menos del 60% de asistencia a los entrenamientos en este periodo. Entrenar con regularidad es importante para seguir creciendo. El entrenador también pudo ver menos a este jugador, así que esta evaluación es menos completa.',teamSec:'Equipo por sección',teamCrit:'Equipo por criterio',legTop:'verde = puntos más fuertes',legLow:'naranja = enfoque de entrenamiento',tplSave:'Crear plantilla',tplNote:'Una plantilla solo contiene las secciones y los criterios, sin jugadores ni evaluaciones. Pásasela a otros entrenadores: la abren desde Inicio → Abrir mi equipo y empiezan directamente con tus criterios.',tplDone:'Plantilla guardada (solo secciones y criterios).',tplLoaded:'Plantilla cargada. Rellena abajo los datos del equipo y añade tus jugadores. Después guarda con Guardar.',scaleL:['Iniciando','En desarrollo','En su nivel','Fuerte','Destacado'],scaleT:'Qué significan las notas',disc:'Esta ficha es la valoración del entrenador en este momento, no una medición.',covT:'¿Qué has visto en este periodo?',covTr:'Entrenamientos',covWd:'Partidos',covTrO:['—','Todos los entrenamientos','Una parte (p. ej. 1 vez por semana)','Pocas veces'],covWdO:['—','(Casi) todos','Algunos','Ninguno'],covOv:'Otros entrenadores consultados (nombres)',covNote:'Cada mirada cuenta. La ficha simplemente indica lo que viste.',covPl:'Comentado con otro(s) entrenador(es)',limT:'Visto en',limTr:['','todos los entrenamientos','parte de los entrenamientos','pocas veces en el entrenamiento'],limWd:['','(casi) todos los partidos','algunos partidos','ningún partido'],limOv:'Completado con la valoración de ',limOvD:'otros entrenadores',limNo:'Apóyate también en la valoración de otros entrenadores.',ng:'No visto',ngS:'no visto',covReq:'Primer paso: indica qué has visto en este periodo. Después aparecen los jugadores.',impBtn:'Importar desde Excel/CSV',impEx:'Archivo de ejemplo',impNote:'Columnas: Nombre, Apellido y, opcional, trimestre de nacimiento (T1–T4) o fecha de nacimiento. La primera fila puede ser un encabezado.',impDone:'{a} jugador(es) añadido(s)',impSkip:'{b} omitidos (ya existían o vacíos)',impErr:'No se pudo leer este archivo. Usa .xlsx o .csv con dos columnas.',impH:['Nombre','Apellido'],fn:'Nombre',ln:'Apellido',kw:'Trimestre de nacimiento',kwNote:'Los jugadores nacidos a principios de año (T1) suelen ir más avanzados en su desarrollo que los de finales de año (T4). Tenlo en cuenta, sobre todo en el físico.',goalsT:'Objetivos para el próximo periodo',goalPh:'p. ej. pasar más con la izquierda',prevGoals:'Objetivos de la vez anterior',gSt:['Cumplido','En parte','Todavía no'],opsT:'Partidos',opsPlayed:'{a} de {b} jugados',opsAbs:'Ausente',opsSt:{ziek:'enfermo',geblesseerd:'lesionado',eigen:'motivo personal',geschorst:'sancionado',trainer:'decisión del entrenador'},opsNone:'No hay partidos en este periodo.',opsPriv:'Solo para entrenadores',opsDone:'Opstelling cargado: {m} partidos, {k} jugadores emparejados, {n} jugadores nuevos.',opsFrom:'de Opstelling',pairT:'Emparejar jugadores',pairNote:'Estos nombres no se reconocieron automáticamente. Elige a quién corresponden.',pairNew:'Añadir jugador nuevo',pairSkip:'Omitir',pairOk:'Confirmar',t2T:'Evaluación de otro entrenador',t2Note:'Carga el archivo de equipo de un compañero que evaluó a los mismos jugadores, con la misma plantilla. Las notas se promedian por criterio; ‘No visto’ no cuenta.',t2Load:'Abrir archivo de otro entrenador',t2By:'Evaluación de 2 entrenadores',t2Only:'Evaluación de',t2Loaded:'Evaluación de {n} cargada: {k} jugadores emparejados.',t2Cur:'Cargada: evaluación de {n}',t2Diff:'Diferencias grandes entre entrenadores',t2DiffNote:'2 puntos o más de diferencia. Solo para entrenadores, para hablarlo juntos.',t2None:'No hay diferencias grandes.',t2Err:'Este no es un archivo de equipo de la evaluación.',goalLib:'Objetivos',goalLibNote:'Estos objetivos aparecen en el desplegable de Evaluar. Añade los tuyos; se guardan en el archivo del equipo y en la plantilla.',goalSug:'Sugeridos (puntos a mejorar de este jugador)',goalFree:'Texto propio…',goalNone:'— Elige un objetivo —',goalAdd:'Añadir objetivo',goalCrit:'Criterio',goalText:'Nuevo objetivo',goalOwn:'propio',wTitle:'Bienvenido',wSub:'¿Qué quieres hacer?',wNew:'Empezar un equipo nuevo',wNewS:'Listo en 2 minutos: nombre del equipo, jugadores y a empezar. Los criterios ya están preparados.',wOpen:'Abrir mi equipo',wOpenS:'Abre el archivo de equipo que guardaste antes.',wDemo:'Ver un ejemplo',wDemoS:'Mira enseguida cómo funciona, con un equipo ficticio. No se guarda nada.',wCont:'Continuar con',wContS:'Último trabajo',wHome:'Inicio',demoBar:'Esto es un ejemplo con jugadores ficticios. No se guarda nada.',demoStart:'Empieza tu equipo',demoClose:'Cerrar ejemplo',demoNoSave:'En el ejemplo no se guarda nada. Empieza tu equipo para poder guardar.',nzT:'Equipo nuevo',nz1:'Tu equipo',nz2:'Tus jugadores',nz2S:'Pega o escribe los nombres, uno por línea: Nombre Apellido. Puedes copiarlos de Twizzit, WhatsApp o Excel.',nz2P:'Lucas Maes\nNoah Janssens\n…',nz3:'Empezar',nz3S:'Los 25 criterios y los objetivos ya están preparados. Puedes cambiarlos después en Ajustes.',nzGo:'Empezar la primera evaluación',nzImp:'o importar desde Excel/CSV',nzCount:'{n} jugadores',nzNeed:'Rellena al menos el nombre del equipo o un jugador.',nzReplace:'Se cerrará tu equipo actual. ¿Lo has guardado con Guardar?',advT:'Avanzado',advS:'Segundo entrenador, plantilla, exportar, objetivos y criterios',nextEval:'Empieza tu primera evaluación',nextPlayers:'Añadir jugadores',scale:'Escala 1–5',startBtn:'Empezar evaluación',dayHint:'Se guarda por mes. Si eliges un día de un mes que ya existe, sigues con esa evaluación.'},
+en:{defAsk:'There are 4 new defending criteria: 1v1 defending, pressing, defensive positioning and intercepting & anticipating. Add them to this team? Earlier evaluations stay as they are.',opsEval:'Matches in this period: {a} of {b} played (from Opstelling).',ihT:'Add Spelersevaluatie to your Home Screen',ih1:'Tap {i} <b>Share</b>.',ih2:'Choose <b>Add to Home Screen</b>. Not there? Scroll down.',ih3:'Tap <b>Add</b>.',ihN:'Then open Spelersevaluatie from the icon, even offline. Don’t see the share icon? Open this page in Safari first.',ihTm:'Add Spelersevaluatie to your Dock',ihM:'In Safari choose <b>File › Add to Dock</b>. Then open Spelersevaluatie as an app, even offline.',ihX:'Not now',doneL:'Done',impHow:'What should the file look like?',tapEdit:'Tap a name or the positions to change them.',kwS:'Quarter',title:'Player evaluation',demoShort:'Example · nothing is saved',closeL:'Close',instL:'Install as app',instX:'With its own icon; .groei files then open with a double-click.',localNote:'The tool sends nothing to the internet. You keep your files wherever you choose.',manualL:'Manual (PDF, in Dutch)',offlineL:'Local version (zip)',mgT:'Combine evaluations of several coaches',mgB:'Choose files of other coaches',mgNote:'Choose one or more team files (.groei) from other coaches of this team. The tool creates a new file with the average per criterion; ‘Not seen’ does not count. Advice, goals, attendance and potential come from your file. The original files stay unchanged.',mgIs:'This is already a combined file. Want to combine again? Open your own team file first.',mgDone:'Combined file created with {n} coaches. Choose where to save it. Your own file stays unchanged.',mgBad:'{n} file(s) skipped (not a team file).',mgUnm:'Not matched (different spelling?)',mgBan:'Combined file · joint assessment of {n} coaches: {t} · {d}. Something changed? Combine again from your own file.',mgSuffix:'average',mgMe:'Head coach',mgTr:'Coach',jointBy:'Joint assessment of {n} coaches',teamPdf:'Team report as PDF',teamRep:'Team report',nEval:'{n} players evaluated',allCrit:'All criteria (average)',teamLeg:'Green = strongest points of the team · orange = training focus · dashed line = previous evaluation',teamDisc:'Team average · coach assessment, not a measurement. Contains no data of individual players.',keyHintC:'Tip: click a player and use keys 1–5 (0 = not seen). Arrows ↑↓ to move.',emSp:'Per player',emCr:'Per criterion',critSel:'Criterion',crProg:'{a} of {b} players filled in',nextCrit:'Next criterion',carryB:'Copy previous scores',carryX:'Then you only change what has changed.',carryN:'{n} scores copied from last time (dashed). Click the right score to confirm, or confirm all at once.',carryAll:'Confirm all',carryCrit:'Copy previous scores for players without a score',carryTag:'copied',svConvert:'New: team files now end in .groei. Choose once where to save it, for example in the same place. After that you no longer need the old .json file.',teamFile:'Team file',svMissing:'Your team file could not be found. Maybe it was moved or renamed. Choose where to save it.',svDenied:'Without permission the tool cannot update your file. Choose where to save it.',svAgain:'Click Save once more to choose where to save the file.',svDl:'Saved in your Downloads folder.',svDlTip:'Tip: in Chrome or Edge the same file is updated every time.',tabsS:['Start','Team','Card','Evaluate','Settings'],teamThema:'Team by theme',coachOnly:'coaches only',omsNote:'B+→B- = transition after losing the ball, B-→B+ = after winning it.',moreM:'More',progT:'{a} of {b} players evaluated',moreT:'More details',posShort:'Positions',goalsShort:'Goals',keyHint:'Tip: click a criterion and use keys 1–5 (0 = not seen). Arrows ↑↓ to move.',opsAvail:'Available for {a} of {b} matches',colTr:'Training',colWd:'Played',rights:'All rights reserved',aboutL:'About this tool',lic1:'Coaches of KSC OLVE may use this tool freely and share it within the club.',lic2:'Without written permission from the author it is not allowed to:',lic3:'modify the tool or the code, or reuse parts of it;',lic4:'sell the tool or charge for it;',lic5:'pass it on to, or use it in, other clubs.',lic6:'Includes jsPDF 2.5.2 (MIT licence).',backStart:'Back to start',pdfOne:'Player card',pdfMany:'Player cards',impExFile:'Example player list',critT:'Evaluation criteria',savedShort:'Saved',sbText:'Your changes are not in your file yet.',stTip:'Click to save (Ctrl+S)',opsH:'Players from Opstelling',opsB:'Get players from Opstelling',opsPN:'Pulls the players and their positions from your Opstelling file, so you don’t have to type the names. The matches show under Evaluate how often you saw a player in a match.',opsCur:'Linked: {n} matches',opsAtt:'Get players from Opstelling',opsUpd:'Read Opstelling again',rbL:'Evaluation',rbOld:'Earlier',rbNew:'New evaluation',rbFirst:'Start your first evaluation',rbNow:'You are evaluating',rbDay:'Pick a day',rbCancel:'Cancel',tabs:['Start','Team','Player card','Evaluate','Settings'],load:'Load',save:'Save',unsaved:'Unsaved changes',savedAt:'Saved in',noFile:'Not saved to a file yet',moment:'Evaluation',none:'No evaluations',team:'Team overview',strong:'Team strengths',focus:'Team training focus',all:'All players',sort:'Sort by',name:'Name',total:'Total',growth:'Progress',notCount:'not counted',totNote:'Total = average of the sections that count. Physical does not count towards the total by default (can be changed in Settings). Click a name to open the player card.',bestGrowth:'Most progress',growthEmpty:'Appears once there is a second evaluation.',positions:'Positions in the team',mainPos:'Bold = main position.',noEval:'No evaluations for this month yet.',startEval:'Start evaluating',noPlayers:'No players yet. Add them in Settings.',of:'of',notYet:'has no evaluation yet for',evalNow:'Evaluate now',noPos:'No positions yet',att:'Training attendance',prev:'previous',dashed:'dashed line',strengths:'Strengths',work:'Work points',advice:'Coach’s advice',noAdvice:'No advice yet.',copy:'Copy as text',copied:'Copied.',copyFail:'Copy failed.',print:'Print',pdfSave:'Save PDF',pdfAll:'All cards as PDF',privPot:'Coaches only · Performance vs potential',notInTotal:'Not counted in the total',evalTitle:'Evaluate',player:'Player',filled:'criteria filled in',newMoment:'New evaluation: pick a day',add:'Add',posTitle:'Positions (max. 3, in order)',attUnit:'% of training sessions (e.g. from Twizzit)',pot:'Performance vs potential',potNote:'Does the player perform as he can? 3 = as expected, higher = above. Coaches only, not counted.',adviceHint:'2 strengths and 1 or 2 concrete work points.',nextPlayer:'Next player',converted:'converted',settings:'Settings',teamData:'Team details',club:'Club',teamName:'Team',category:'Category',season:'Season',trainer:'Coach',players:'Players',addPlayer:'Add player',namePh:'Surname First name',archive:'Archive',restore:'Restore',archived:'Archived players',archivedNote:'Archived players disappear from the lists; their history stays in the file.',moments:'Evaluations',remove:'Delete',sections:'Sections and criteria',countsTotal:'counts in total',addCrit:'Add criterion',critName:'Name',critShort:'Short name (table)',critDesc:'Description',addSection:'Add section',sectionName:'Section name',file:'File',newTeam:'New empty team',csv:'Export to Excel (CSV)',confirmDel:'Delete this? Scores already given will no longer be shown.',confirmNew:'Start a new empty team? Save your current file first.',confirmMoment:'Delete this evaluation and all its scores?',loadErr:'This is not a valid evaluation file.',loaded:'File loaded',exists:'Already exists',fileNote:'Save puts everything in one team file per season. Later, open it via Start → Open my team. The browser also keeps your work in between, but that is not a backup.',restored:'Your last work was restored from the browser.',lastMoment:'Pick an evaluation first or create one under Evaluate.',lowAttT:'Low training attendance',lowAttX:'Less than 60% training attendance in this period. Training regularly is important to keep growing. The coach also saw this player less, so this evaluation is less complete.',teamSec:'Team by section',teamCrit:'Team by criterion',legTop:'green = strongest points',legLow:'orange = training focus',tplSave:'Create template',tplNote:'A template contains only the sections and criteria, without players or evaluations. Give it to other coaches: they open it via Start → Open my team and start right away with your criteria.',tplDone:'Template saved (sections and criteria only).',tplLoaded:'Template loaded. Fill in the team details below and add your players. Then save with Save.',scaleL:['Beginning','Developing','On track','Strong','Outstanding'],scaleT:'What the scores mean',disc:'This card is the coach’s assessment at this moment, not a measurement.',covT:'What did you see in this period?',covTr:'Training',covWd:'Matches',covTrO:['—','All sessions','Part of them (e.g. once a week)','Rarely'],covWdO:['—','(Almost) all','Some','None'],covOv:'Other coaches consulted (names)',covNote:'Every look counts. The card simply shows what you saw.',covPl:'Discussed with other coach(es)',limT:'Seen during',limTr:['','all sessions','part of the sessions','rarely at training'],limWd:['','(almost) all matches','some matches','no matches'],limOv:'Completed with input from ',limOvD:'other coaches',limNo:'Also rely on the other coaches.',ng:'Not seen',ngS:'not seen',covReq:'First step: mark what you saw in this period. Then the players appear.',impBtn:'Import from Excel/CSV',impEx:'Example file',impNote:'Columns: First name, Last name and optionally birth quarter (T1–T4) or date of birth. The first row may be a header.',impDone:'{a} player(s) added',impSkip:'{b} skipped (already existed or empty)',impErr:'This file could not be read. Use .xlsx or .csv with two columns.',impH:['First name','Last name'],fn:'First name',ln:'Last name',kw:'Birth quarter',kwNote:'Players born early in the year (T1) are often further in their development than players born late in the year (T4). Keep this in mind, especially for physical.',goalsT:'Goals for the next period',goalPh:'e.g. pass more with the left foot',prevGoals:'Goals from last time',gSt:['Achieved','Partly','Not yet'],opsT:'Matches',opsPlayed:'{a} of {b} played',opsAbs:'Absent',opsSt:{ziek:'ill',geblesseerd:'injured',eigen:'personal reason',geschorst:'suspended',trainer:'coach’s choice'},opsNone:'No matches in this period.',opsPriv:'Coaches only',opsDone:'Opstelling loaded: {m} matches, {k} players matched, {n} new players.',opsFrom:'from Opstelling',pairT:'Match players',pairNote:'These names were not recognised automatically. Choose who they belong to.',pairNew:'Add new player',pairSkip:'Skip',pairOk:'Confirm',t2T:'Another coach’s evaluation',t2Note:'Load the team file of a colleague who evaluated the same players with the same template. Scores are averaged per criterion; ‘Not seen’ does not count.',t2Load:'Open another coach’s file',t2By:'Evaluation by 2 coaches',t2Only:'Evaluation by',t2Loaded:'Evaluation by {n} loaded: {k} players matched.',t2Cur:'Loaded: evaluation by {n}',t2Diff:'Large differences between coaches',t2DiffNote:'2 points or more apart. Coaches only, to discuss together.',t2None:'No large differences.',t2Err:'This is not a team file of the player evaluation.',goalLib:'Goals',goalLibNote:'These goals appear in the drop-down under Evaluate. Add your own; they are saved in the team file and in the template.',goalSug:'Suggested (this player’s work points)',goalFree:'Own text…',goalNone:'— Choose a goal —',goalAdd:'Add goal',goalCrit:'Criterion',goalText:'New goal',goalOwn:'own',wTitle:'Welcome',wSub:'What would you like to do?',wNew:'Start a new team',wNewS:'Ready in 2 minutes: team name, players and go. The criteria are already set up.',wOpen:'Open my team',wOpenS:'Open the team file you saved before.',wDemo:'See an example',wDemoS:'See right away how it works, with a fictional team. Nothing is saved.',wCont:'Continue with',wContS:'Last worked on',wHome:'Start screen',demoBar:'This is an example with fictional players. Nothing is saved.',demoStart:'Start your own team',demoClose:'Close example',demoNoSave:'Nothing is saved in the example. Start your own team to save.',nzT:'New team',nz1:'Your team',nz2:'Your players',nz2S:'Paste or type the names, one per line: First name Last name. You can copy them from Twizzit, WhatsApp or Excel.',nz2P:'Lucas Maes\nNoah Janssens\n…',nz3:'Start',nz3S:'The 25 criteria and the goals are already set up. You can change them later in Settings.',nzGo:'Start first evaluation',nzImp:'or import from Excel/CSV',nzCount:'{n} players',nzNeed:'Fill in at least a team name or one player.',nzReplace:'Your current team will be closed. Did you save it with Save?',advT:'Advanced',advS:'Second coach, template, export, goals and criteria',nextEval:'Start your first evaluation',nextPlayers:'Add players',scale:'Scale 1–5',startBtn:'Start evaluation',dayHint:'Saved per month. Picking a day in a month that already exists continues that evaluation.'}};
 const T=(nl,es,en)=>({nl,es,en});
 const STD=[
  {id:'tech',naam:T('Techniek','Técnica','Technique'),telt:true,criteria:[
   {id:'pas',naam:T('Passing','Pase','Passing'),kort:T('Pass','Pase','Pass'),oms:T('Nauwkeurigheid, timing en keuze van de pass.','Precisión, timing y elección del pase.','Accuracy, timing and choice of pass.')},
   {id:'bal',naam:T('Balcontrole (eerste aanname)','Control (primer toque)','Ball control (first touch)'),kort:T('Aanname','Control','Control'),oms:T('Eerste baltoets en controle in verschillende situaties.','Primer toque y control en distintas situaciones.','First touch and control in different situations.')},
   {id:'pas1v1',naam:T('Passeren / 1v1 aanvallend','Regate / 1v1 ofensivo','Dribbling / 1v1 attacking'),kort:T('1v1','1v1','1v1'),oms:T('Tegenstander uitschakelen met dribbel of kapbeweging; aanvallende duels.','Superar al rival con regate o recorte; duelos ofensivos.','Beating an opponent with a dribble or turn; attacking duels.')},
+  {id:'v1v1',naam:T('1v1 verdedigend','1v1 defensivo','1v1 defending'),kort:T('1v1 verd.','1v1 def.','1v1 def.'),oms:T('Juiste afstand en houding, schuin staan en het goede moment kiezen om in te grijpen.','Distancia y postura correctas, perfilarse y elegir el momento justo para intervenir.','Right distance and stance, standing side-on and choosing the right moment to step in.')},
   {id:'afw',naam:T('Afwerken','Definición','Finishing'),kort:T('Afwerken','Definición','Finishing'),oms:T('Kracht en precisie bij afwerken op doel.','Potencia y precisión al tirar a portería.','Power and accuracy when shooting on goal.')},
   {id:'twee',naam:T('Tweevoetigheid','Ambas piernas','Two-footedness'),kort:T('2 voeten','2 piernas','2 feet'),oms:T('Beide voeten kunnen gebruiken bij pass, aanname en schot.','Usar ambas piernas en pase, control y tiro.','Using both feet to pass, control and shoot.')},
   {id:'hand',naam:T('Handelingssnelheid','Velocidad de ejecución','Speed of execution'),kort:T('Handeling','Ejecución','Execution'),oms:T('Snel en correct uitvoeren van technische handelingen onder druk.','Ejecutar acciones técnicas rápido y bien bajo presión.','Performing technical actions quickly and correctly under pressure.')}]},
@@ -911,6 +912,9 @@ const STD=[
   {id:'pos',naam:T('Positiespel & aanbieden','Posicionamiento y ofrecerse','Positioning & showing for the ball'),kort:T('Positie','Posición','Position'),oms:T('Juiste posities innemen en zich aanbieden in balbezit, ook in opbouw en aanval.','Ocupar la posición correcta y ofrecerse con balón, también en la salida y el ataque.','Taking the right position and offering for the ball, also in build-up and attack.')},
   {id:'bzb',naam:T('Bewegen zonder bal / ruimte maken','Movimiento sin balón / crear espacio','Movement off the ball / creating space'),kort:T('Zonder bal','Sin balón','Off ball'),oms:T('Loopacties zonder bal die ruimte creëren voor zichzelf of medespelers.','Desmarques que crean espacio para uno mismo o los compañeros.','Runs off the ball that create space for himself or teammates.')},
   {id:'lez',naam:T('Spellezen & beslissen','Lectura de juego y decisión','Reading the game & decisions'),kort:T('Spellezen','Lectura','Reading'),oms:T('Scannen, opties herkennen en de juiste keuze maken.','Escanear, reconocer opciones y elegir bien.','Scanning, recognising options and making the right choice.')},
+  {id:'druk',naam:T('Druk zetten','Presionar','Pressing'),kort:T('Druk','Presión','Pressing'),oms:T('Snel en slim druk zetten op de balbezitter, een passlijn afsluiten en meedoen als de ploeg drukt.','Presionar rápido y con criterio al poseedor, cerrar una línea de pase y presionar junto con el equipo.','Pressing the ball carrier quickly and smartly, closing a passing lane and pressing together with the team.')},
+  {id:'vpos',naam:T('Verdedigend positiespel','Posición defensiva','Defensive positioning'),kort:T('Verd. positie','Pos. def.','Def. position'),oms:T('Tussen tegenstander en doel staan, compact blijven met de ploeg en rugdekking geven.','Situarse entre el rival y la portería, mantenerse compacto con el equipo y dar cobertura.','Staying between opponent and goal, keeping compact with the team and covering teammates.')},
+  {id:'ond',naam:T('Onderscheppen & anticiperen','Anticipar e interceptar','Intercepting & anticipating'),kort:T('Onderscheppen','Interceptar','Intercepting'),oms:T('De pass lezen, op tijd in de lijn staan en onderscheppen in plaats van te moeten tackelen.','Leer el pase, llegar a tiempo a la línea y cortar en lugar de tener que entrar.','Reading the pass, getting into the lane in time and intercepting instead of having to tackle.')},
   {id:'omv',naam:T('Omschakelen bij balverlies (B+→B-)','Transición tras pérdida (B+→B-)','Transition after losing the ball (B+→B-)'),kort:T('B+→B-','B+→B-','B+→B-'),oms:T('Snel druk zetten, compact worden en het verdedigend duel aangaan.','Presionar rápido, juntarse y ir al duelo defensivo.','Pressing quickly, staying compact and winning the defensive duel.')},
   {id:'omw',naam:T('Omschakelen bij balwinst (B-→B+)','Transición tras recuperación (B-→B+)','Transition after winning the ball (B-→B+)'),kort:T('B-→B+','B-→B+','B-→B+'),oms:T('Snel aansluiten en vooruit denken na balwinst.','Incorporarse rápido y pensar hacia adelante tras recuperar.','Joining quickly and thinking forward after winning the ball.')}]},
  {id:'fys',naam:T('Fysiek','Físico','Physical'),telt:false,criteria:[
@@ -926,7 +930,7 @@ const STD=[
   {id:'coach',naam:T('Coachbaarheid','Se deja entrenar','Coachability'),kort:T('Coachbaar','Entrenable','Coachable'),oms:T('Openstaan voor feedback en kritiek, en die toepassen.','Abierto a la corrección y la crítica, y la aplica.','Open to feedback and criticism, and applies it.')},
   {id:'ploeg',naam:T('Ploeggeest & fair play','Espíritu de equipo y juego limpio','Team spirit & fair play'),kort:T('Ploeggeest','Equipo','Team'),oms:T('Sociaal en sportief gedrag, respect voor medespelers en tegenstanders.','Comportamiento social y deportivo, respeto a compañeros y rivales.','Social and sporting behaviour, respect for teammates and opponents.')}]}];
 const POS=[['GK',T('GK','POR','GK'),T('Doelman','Portero','Goalkeeper'),'1'],['RA',T('RA','LD','RB'),T('Rechtsachter','Lateral derecho','Right back'),'2'],['CV',T('CV','DFC','CB'),T('Centrale verdediger','Defensa central','Centre back'),'3/4'],['LA',T('LA','LI','LB'),T('Linksachter','Lateral izquierdo','Left back'),'5'],['VM',T('VM','MCD','DM'),T('Verdedigende middenvelder','Mediocentro defensivo','Defensive midfielder'),'6'],['CM',T('CM','MC','CM'),T('Centrale middenvelder','Mediocentro','Central midfielder'),'8'],['AM',T('AM','MP','AM'),T('Aanvallende middenvelder','Mediapunta','Attacking midfielder'),'10'],['RB',T('RB','ED','RW'),T('Rechtsbuiten','Extremo derecho','Right winger'),'7'],['LB',T('LB','EI','LW'),T('Linksbuiten','Extremo izquierdo','Left winger'),'11'],['SP',T('SP','DC','ST'),T('Spits','Delantero centro','Striker'),'9']];
-const STDG=[{"id": "g_pas_1", "crit": "pas", "tekst": {"nl": "Passen met de juiste snelheid", "es": "Pasar con la velocidad adecuada", "en": "Pass at the right pace"}}, {"id": "g_pas_2", "crit": "pas", "tekst": {"nl": "Passen naar de goede voet van een medespeler", "es": "Pasar al pie bueno del compañero", "en": "Pass to a teammate’s stronger foot"}}, {"id": "g_bal_1", "crit": "bal", "tekst": {"nl": "Eerste aanname weg van de tegenstander", "es": "Primer control alejándose del rival", "en": "First touch away from the opponent"}}, {"id": "g_bal_2", "crit": "bal", "tekst": {"nl": "Bal onder controle houden onder druk", "es": "Mantener el balón controlado bajo presión", "en": "Keep the ball under control under pressure"}}, {"id": "g_pas1v1_1", "crit": "pas1v1", "tekst": {"nl": "Vaker het 1-tegen-1 durven aangaan", "es": "Atreverse más a jugar el 1 contra 1", "en": "Take on the 1v1 more often"}}, {"id": "g_pas1v1_2", "crit": "pas1v1", "tekst": {"nl": "Een vaste schijnbeweging beheersen", "es": "Dominar un regate fijo", "en": "Master one go-to feint"}}, {"id": "g_afw_1", "crit": "afw", "tekst": {"nl": "Vaker op doel trappen", "es": "Tirar más a portería", "en": "Shoot on goal more often"}}, {"id": "g_afw_2", "crit": "afw", "tekst": {"nl": "Rustig blijven voor doel", "es": "Mantener la calma ante la portería", "en": "Stay calm in front of goal"}}, {"id": "g_twee_1", "crit": "twee", "tekst": {"nl": "Vaker met de zwakke voet passen", "es": "Pasar más con la pierna débil", "en": "Pass more with the weaker foot"}}, {"id": "g_twee_2", "crit": "twee", "tekst": {"nl": "Aannemen met de zwakke voet", "es": "Controlar con la pierna débil", "en": "Control with the weaker foot"}}, {"id": "g_hand_1", "crit": "hand", "tekst": {"nl": "Sneller kiezen na de aanname", "es": "Decidir más rápido tras el control", "en": "Decide faster after the first touch"}}, {"id": "g_hand_2", "crit": "hand", "tekst": {"nl": "Spelen in één of twee keer raken", "es": "Jugar a uno o dos toques", "en": "Play in one or two touches"}}, {"id": "g_pos_1", "crit": "pos", "tekst": {"nl": "Zich vaker aanbieden tussen de lijnen", "es": "Ofrecerse más entre líneas", "en": "Show for the ball between the lines more often"}}, {"id": "g_pos_2", "crit": "pos", "tekst": {"nl": "Breedte en diepte houden", "es": "Mantener amplitud y profundidad", "en": "Keep width and depth"}}, {"id": "g_bzb_1", "crit": "bzb", "tekst": {"nl": "Na een pass meteen opnieuw bewegen", "es": "Moverse de nuevo justo después de pasar", "en": "Move again right after a pass"}}, {"id": "g_bzb_2", "crit": "bzb", "tekst": {"nl": "Ruimte maken voor een medespeler", "es": "Crear espacio para un compañero", "en": "Create space for a teammate"}}, {"id": "g_lez_1", "crit": "lez", "tekst": {"nl": "Over de schouder kijken vóór de aanname", "es": "Mirar por encima del hombro antes del control", "en": "Check over the shoulder before receiving"}}, {"id": "g_lez_2", "crit": "lez", "tekst": {"nl": "De vrije medespeler zien", "es": "Ver al compañero libre", "en": "Spot the free teammate"}}, {"id": "g_omv_1", "crit": "omv", "tekst": {"nl": "Meteen druk zetten na balverlies", "es": "Presionar enseguida tras perder el balón", "en": "Press immediately after losing the ball"}}, {"id": "g_omv_2", "crit": "omv", "tekst": {"nl": "Snel terug achter de bal", "es": "Volver rápido detrás del balón", "en": "Get back behind the ball quickly"}}, {"id": "g_omw_1", "crit": "omw", "tekst": {"nl": "Na balwinst vooruit kijken", "es": "Mirar hacia adelante tras recuperar", "en": "Look forward after winning the ball"}}, {"id": "g_omw_2", "crit": "omw", "tekst": {"nl": "Snel aansluiten bij de aanval", "es": "Incorporarse rápido al ataque", "en": "Join the attack quickly"}}, {"id": "g_snel_1", "crit": "snel", "tekst": {"nl": "Explosief starten", "es": "Arrancar de forma explosiva", "en": "Start explosively"}}, {"id": "g_snel_2", "crit": "snel", "tekst": {"nl": "Volle snelheid houden tot het einde van de actie", "es": "Mantener la velocidad máxima hasta el final de la acción", "en": "Keep full speed until the end of the action"}}, {"id": "g_coord_1", "crit": "coord", "tekst": {"nl": "Vlotter draaien met de bal", "es": "Girar con más soltura con el balón", "en": "Turn more smoothly with the ball"}}, {"id": "g_coord_2", "crit": "coord", "tekst": {"nl": "Werken aan looptechniek", "es": "Trabajar la técnica de carrera", "en": "Work on running technique"}}, {"id": "g_kracht_1", "crit": "kracht", "tekst": {"nl": "Lichaam tussen tegenstander en bal zetten", "es": "Poner el cuerpo entre el rival y el balón", "en": "Put your body between opponent and ball"}}, {"id": "g_kracht_2", "crit": "kracht", "tekst": {"nl": "Stevig staan in duels", "es": "Mantenerse firme en los duelos", "en": "Stand strong in duels"}}, {"id": "g_conc_1", "crit": "conc", "tekst": {"nl": "Gefocust blijven tot het einde van de oefening", "es": "Mantener la concentración hasta el final del ejercicio", "en": "Stay focused until the end of the drill"}}, {"id": "g_conc_2", "crit": "conc", "tekst": {"nl": "Afspraken onthouden in de wedstrijd", "es": "Recordar los acuerdos durante el partido", "en": "Remember the agreements during the match"}}, {"id": "g_inzet_1", "crit": "inzet", "tekst": {"nl": "Elke oefening aan volle intensiteit", "es": "Cada ejercicio a máxima intensidad", "en": "Every drill at full intensity"}}, {"id": "g_inzet_2", "crit": "inzet", "tekst": {"nl": "Op tijd en klaar voor de training", "es": "Puntual y preparado para el entrenamiento", "en": "On time and ready for training"}}, {"id": "g_door_1", "crit": "door", "tekst": {"nl": "Blijven proberen na een fout", "es": "Seguir intentándolo tras un error", "en": "Keep trying after a mistake"}}, {"id": "g_door_2", "crit": "door", "tekst": {"nl": "Tot het einde blijven gaan bij achterstand", "es": "Seguir hasta el final cuando vamos perdiendo", "en": "Keep going to the end when behind"}}, {"id": "g_durf_1", "crit": "durf", "tekst": {"nl": "Vaker de bal vragen", "es": "Pedir más el balón", "en": "Ask for the ball more often"}}, {"id": "g_durf_2", "crit": "durf", "tekst": {"nl": "Initiatief nemen in de wedstrijd", "es": "Tomar la iniciativa en el partido", "en": "Take initiative in the match"}}, {"id": "g_zelf_1", "crit": "zelf", "tekst": {"nl": "Rustig blijven bij een beslissing van de scheidsrechter", "es": "Mantener la calma ante una decisión del árbitro", "en": "Stay calm after a referee’s decision"}}, {"id": "g_zelf_2", "crit": "zelf", "tekst": {"nl": "Emoties onder controle na een fout", "es": "Controlar las emociones tras un error", "en": "Keep emotions under control after a mistake"}}, {"id": "g_coach_1", "crit": "coach", "tekst": {"nl": "Feedback meteen proberen toe te passen", "es": "Intentar aplicar enseguida las correcciones", "en": "Try to apply feedback right away"}}, {"id": "g_coach_2", "crit": "coach", "tekst": {"nl": "Zelf vragen stellen aan de trainer", "es": "Hacer preguntas al entrenador", "en": "Ask the coach questions yourself"}}, {"id": "g_ploeg_1", "crit": "ploeg", "tekst": {"nl": "Medespelers aanmoedigen", "es": "Animar a los compañeros", "en": "Encourage teammates"}}, {"id": "g_ploeg_2", "crit": "ploeg", "tekst": {"nl": "Helpen bij het opruimen van het materiaal", "es": "Ayudar a recoger el material", "en": "Help put away the equipment"}}];
+const STDG=[{"id": "g_pas_1", "crit": "pas", "tekst": {"nl": "Passen met de juiste snelheid", "es": "Pasar con la velocidad adecuada", "en": "Pass at the right pace"}}, {"id": "g_pas_2", "crit": "pas", "tekst": {"nl": "Passen naar de goede voet van een medespeler", "es": "Pasar al pie bueno del compañero", "en": "Pass to a teammate’s stronger foot"}}, {"id": "g_bal_1", "crit": "bal", "tekst": {"nl": "Eerste aanname weg van de tegenstander", "es": "Primer control alejándose del rival", "en": "First touch away from the opponent"}}, {"id": "g_bal_2", "crit": "bal", "tekst": {"nl": "Bal onder controle houden onder druk", "es": "Mantener el balón controlado bajo presión", "en": "Keep the ball under control under pressure"}}, {"id": "g_pas1v1_1", "crit": "pas1v1", "tekst": {"nl": "Vaker het 1-tegen-1 durven aangaan", "es": "Atreverse más a jugar el 1 contra 1", "en": "Take on the 1v1 more often"}}, {"id": "g_pas1v1_2", "crit": "pas1v1", "tekst": {"nl": "Een vaste schijnbeweging beheersen", "es": "Dominar un regate fijo", "en": "Master one go-to feint"}}, {"id": "g_afw_1", "crit": "afw", "tekst": {"nl": "Vaker op doel trappen", "es": "Tirar más a portería", "en": "Shoot on goal more often"}}, {"id": "g_afw_2", "crit": "afw", "tekst": {"nl": "Rustig blijven voor doel", "es": "Mantener la calma ante la portería", "en": "Stay calm in front of goal"}}, {"id": "g_twee_1", "crit": "twee", "tekst": {"nl": "Vaker met de zwakke voet passen", "es": "Pasar más con la pierna débil", "en": "Pass more with the weaker foot"}}, {"id": "g_twee_2", "crit": "twee", "tekst": {"nl": "Aannemen met de zwakke voet", "es": "Controlar con la pierna débil", "en": "Control with the weaker foot"}}, {"id": "g_hand_1", "crit": "hand", "tekst": {"nl": "Sneller kiezen na de aanname", "es": "Decidir más rápido tras el control", "en": "Decide faster after the first touch"}}, {"id": "g_hand_2", "crit": "hand", "tekst": {"nl": "Spelen in één of twee keer raken", "es": "Jugar a uno o dos toques", "en": "Play in one or two touches"}}, {"id": "g_pos_1", "crit": "pos", "tekst": {"nl": "Zich vaker aanbieden tussen de lijnen", "es": "Ofrecerse más entre líneas", "en": "Show for the ball between the lines more often"}}, {"id": "g_pos_2", "crit": "pos", "tekst": {"nl": "Breedte en diepte houden", "es": "Mantener amplitud y profundidad", "en": "Keep width and depth"}}, {"id": "g_bzb_1", "crit": "bzb", "tekst": {"nl": "Na een pass meteen opnieuw bewegen", "es": "Moverse de nuevo justo después de pasar", "en": "Move again right after a pass"}}, {"id": "g_bzb_2", "crit": "bzb", "tekst": {"nl": "Ruimte maken voor een medespeler", "es": "Crear espacio para un compañero", "en": "Create space for a teammate"}}, {"id": "g_lez_1", "crit": "lez", "tekst": {"nl": "Over de schouder kijken vóór de aanname", "es": "Mirar por encima del hombro antes del control", "en": "Check over the shoulder before receiving"}}, {"id": "g_lez_2", "crit": "lez", "tekst": {"nl": "De vrije medespeler zien", "es": "Ver al compañero libre", "en": "Spot the free teammate"}}, {"id": "g_omv_1", "crit": "omv", "tekst": {"nl": "Meteen druk zetten na balverlies", "es": "Presionar enseguida tras perder el balón", "en": "Press immediately after losing the ball"}}, {"id": "g_omv_2", "crit": "omv", "tekst": {"nl": "Snel terug achter de bal", "es": "Volver rápido detrás del balón", "en": "Get back behind the ball quickly"}}, {"id": "g_omw_1", "crit": "omw", "tekst": {"nl": "Na balwinst vooruit kijken", "es": "Mirar hacia adelante tras recuperar", "en": "Look forward after winning the ball"}}, {"id": "g_omw_2", "crit": "omw", "tekst": {"nl": "Snel aansluiten bij de aanval", "es": "Incorporarse rápido al ataque", "en": "Join the attack quickly"}}, {"id": "g_snel_1", "crit": "snel", "tekst": {"nl": "Explosief starten", "es": "Arrancar de forma explosiva", "en": "Start explosively"}}, {"id": "g_snel_2", "crit": "snel", "tekst": {"nl": "Volle snelheid houden tot het einde van de actie", "es": "Mantener la velocidad máxima hasta el final de la acción", "en": "Keep full speed until the end of the action"}}, {"id": "g_coord_1", "crit": "coord", "tekst": {"nl": "Vlotter draaien met de bal", "es": "Girar con más soltura con el balón", "en": "Turn more smoothly with the ball"}}, {"id": "g_coord_2", "crit": "coord", "tekst": {"nl": "Werken aan looptechniek", "es": "Trabajar la técnica de carrera", "en": "Work on running technique"}}, {"id": "g_kracht_1", "crit": "kracht", "tekst": {"nl": "Lichaam tussen tegenstander en bal zetten", "es": "Poner el cuerpo entre el rival y el balón", "en": "Put your body between opponent and ball"}}, {"id": "g_kracht_2", "crit": "kracht", "tekst": {"nl": "Stevig staan in duels", "es": "Mantenerse firme en los duelos", "en": "Stand strong in duels"}}, {"id": "g_conc_1", "crit": "conc", "tekst": {"nl": "Gefocust blijven tot het einde van de oefening", "es": "Mantener la concentración hasta el final del ejercicio", "en": "Stay focused until the end of the drill"}}, {"id": "g_conc_2", "crit": "conc", "tekst": {"nl": "Afspraken onthouden in de wedstrijd", "es": "Recordar los acuerdos durante el partido", "en": "Remember the agreements during the match"}}, {"id": "g_inzet_1", "crit": "inzet", "tekst": {"nl": "Elke oefening aan volle intensiteit", "es": "Cada ejercicio a máxima intensidad", "en": "Every drill at full intensity"}}, {"id": "g_inzet_2", "crit": "inzet", "tekst": {"nl": "Op tijd en klaar voor de training", "es": "Puntual y preparado para el entrenamiento", "en": "On time and ready for training"}}, {"id": "g_door_1", "crit": "door", "tekst": {"nl": "Blijven proberen na een fout", "es": "Seguir intentándolo tras un error", "en": "Keep trying after a mistake"}}, {"id": "g_door_2", "crit": "door", "tekst": {"nl": "Tot het einde blijven gaan bij achterstand", "es": "Seguir hasta el final cuando vamos perdiendo", "en": "Keep going to the end when behind"}}, {"id": "g_durf_1", "crit": "durf", "tekst": {"nl": "Vaker de bal vragen", "es": "Pedir más el balón", "en": "Ask for the ball more often"}}, {"id": "g_durf_2", "crit": "durf", "tekst": {"nl": "Initiatief nemen in de wedstrijd", "es": "Tomar la iniciativa en el partido", "en": "Take initiative in the match"}}, {"id": "g_zelf_1", "crit": "zelf", "tekst": {"nl": "Rustig blijven bij een beslissing van de scheidsrechter", "es": "Mantener la calma ante una decisión del árbitro", "en": "Stay calm after a referee’s decision"}}, {"id": "g_zelf_2", "crit": "zelf", "tekst": {"nl": "Emoties onder controle na een fout", "es": "Controlar las emociones tras un error", "en": "Keep emotions under control after a mistake"}}, {"id": "g_coach_1", "crit": "coach", "tekst": {"nl": "Feedback meteen proberen toe te passen", "es": "Intentar aplicar enseguida las correcciones", "en": "Try to apply feedback right away"}}, {"id": "g_coach_2", "crit": "coach", "tekst": {"nl": "Zelf vragen stellen aan de trainer", "es": "Hacer preguntas al entrenador", "en": "Ask the coach questions yourself"}}, {"id": "g_ploeg_1", "crit": "ploeg", "tekst": {"nl": "Medespelers aanmoedigen", "es": "Animar a los compañeros", "en": "Encourage teammates"}}, {"id": "g_ploeg_2", "crit": "ploeg", "tekst": {"nl": "Helpen bij het opruimen van het materiaal", "es": "Ayudar a recoger el material", "en": "Help put away the equipment"}}, {"id": "g_v1v1_1", "crit": "v1v1", "tekst": {"nl": "Schuin staan en de tegenstander naar buiten dwingen", "es": "Perfilarse y llevar al rival hacia fuera", "en": "Stand side-on and force the opponent wide"}}, {"id": "g_v1v1_2", "crit": "v1v1", "tekst": {"nl": "Niet te snel inspringen in een duel", "es": "No lanzarse demasiado pronto al duelo", "en": "Don’t dive into a duel too early"}}, {"id": "g_druk_1", "crit": "druk", "tekst": {"nl": "Meteen druk zetten op de balbezitter", "es": "Presionar enseguida al poseedor", "en": "Press the ball carrier straight away"}}, {"id": "g_druk_2", "crit": "druk", "tekst": {"nl": "Bij druk zetten een passlijn afsluiten", "es": "Al presionar, cerrar una línea de pase", "en": "Close a passing lane while pressing"}}, {"id": "g_vpos_1", "crit": "vpos", "tekst": {"nl": "Altijd tussen tegenstander en doel staan", "es": "Estar siempre entre el rival y la portería", "en": "Always stay between opponent and goal"}}, {"id": "g_vpos_2", "crit": "vpos", "tekst": {"nl": "Rugdekking geven aan een medespeler", "es": "Dar cobertura a un compañero", "en": "Cover a teammate"}}, {"id": "g_ond_1", "crit": "ond", "tekst": {"nl": "De pass lezen en vroeger in de lijn staan", "es": "Leer el pase y llegar antes a la línea", "en": "Read the pass and get into the lane earlier"}}, {"id": "g_ond_2", "crit": "ond", "tekst": {"nl": "Onderscheppen in plaats van tackelen", "es": "Interceptar en lugar de entrar", "en": "Intercept instead of tackling"}}];
 const blank=()=>({doelen:JSON.parse(JSON.stringify(STDG)),app:'spelersevaluatie',versie:VERSIE,config:{club:'',ploeg:'',categorie:'',seizoen:'',trainer:'',taal:'nl'},secties:JSON.parse(JSON.stringify(STD)),spelers:[],rondes:[],evaluaties:{}});
 const DEMO={
  "app": "spelersevaluatie",
@@ -1001,6 +1005,24 @@ const DEMO={
       "nl": "Tegenstander uitschakelen met dribbel of kapbeweging; aanvallende duels.",
       "es": "Superar al rival con regate o recorte; duelos ofensivos.",
       "en": "Beating an opponent with a dribble or turn; attacking duels."
+     }
+    },
+    {
+     "id": "v1v1",
+     "naam": {
+      "nl": "1v1 verdedigend",
+      "es": "1v1 defensivo",
+      "en": "1v1 defending"
+     },
+     "kort": {
+      "nl": "1v1 verd.",
+      "es": "1v1 def.",
+      "en": "1v1 def."
+     },
+     "oms": {
+      "nl": "Juiste afstand en houding, schuin staan en het goede moment kiezen om in te grijpen.",
+      "es": "Distancia y postura correctas, perfilarse y elegir el momento justo para intervenir.",
+      "en": "Right distance and stance, standing side-on and choosing the right moment to step in."
      }
     },
     {
@@ -1120,6 +1142,60 @@ const DEMO={
       "nl": "Scannen, opties herkennen en de juiste keuze maken.",
       "es": "Escanear, reconocer opciones y elegir bien.",
       "en": "Scanning, recognising options and making the right choice."
+     }
+    },
+    {
+     "id": "druk",
+     "naam": {
+      "nl": "Druk zetten",
+      "es": "Presionar",
+      "en": "Pressing"
+     },
+     "kort": {
+      "nl": "Druk",
+      "es": "Presión",
+      "en": "Pressing"
+     },
+     "oms": {
+      "nl": "Snel en slim druk zetten op de balbezitter, een passlijn afsluiten en meedoen als de ploeg drukt.",
+      "es": "Presionar rápido y con criterio al poseedor, cerrar una línea de pase y presionar junto con el equipo.",
+      "en": "Pressing the ball carrier quickly and smartly, closing a passing lane and pressing together with the team."
+     }
+    },
+    {
+     "id": "vpos",
+     "naam": {
+      "nl": "Verdedigend positiespel",
+      "es": "Posición defensiva",
+      "en": "Defensive positioning"
+     },
+     "kort": {
+      "nl": "Verd. positie",
+      "es": "Pos. def.",
+      "en": "Def. position"
+     },
+     "oms": {
+      "nl": "Tussen tegenstander en doel staan, compact blijven met de ploeg en rugdekking geven.",
+      "es": "Situarse entre el rival y la portería, mantenerse compacto con el equipo y dar cobertura.",
+      "en": "Staying between opponent and goal, keeping compact with the team and covering teammates."
+     }
+    },
+    {
+     "id": "ond",
+     "naam": {
+      "nl": "Onderscheppen & anticiperen",
+      "es": "Anticipar e interceptar",
+      "en": "Intercepting & anticipating"
+     },
+     "kort": {
+      "nl": "Onderscheppen",
+      "es": "Interceptar",
+      "en": "Intercepting"
+     },
+     "oms": {
+      "nl": "De pass lezen, op tijd in de lijn staan en onderscheppen in plaats van te moeten tackelen.",
+      "es": "Leer el pase, llegar a tiempo a la línea y cortar en lugar de tener que entrar.",
+      "en": "Reading the pass, getting into the lane in time and intercepting instead of having to tackle."
      }
     },
     {
@@ -1563,7 +1639,11 @@ const DEMO={
      "durf": 4,
      "zelf": 4,
      "coach": 4,
-     "ploeg": 4
+     "ploeg": 4,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 4,
+     "ond": 3
     },
     "aanwezigheid": 92,
     "potentieel": 4,
@@ -1599,11 +1679,15 @@ const DEMO={
      "durf": 4,
      "zelf": 4,
      "coach": 4,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 2,
+     "druk": 3,
+     "vpos": 2,
+     "ond": 2
     },
     "aanwezigheid": 88,
     "potentieel": 4,
-    "advies": "• Sterk in passeren / 1v1 aanvallend en afwerken.\n• Werkpunten: tweevoetigheid en passing.",
+    "advies": "• Sterk in passeren / 1v1 aanvallend en afwerken.\n• Werkpunten: 1v1 verdedigend en tweevoetigheid.",
     "doelen": [
      {
       "g": "g_pos_1"
@@ -1635,7 +1719,11 @@ const DEMO={
      "durf": 3,
      "zelf": 4,
      "coach": 4,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 85,
     "potentieel": 4,
@@ -1671,7 +1759,11 @@ const DEMO={
      "durf": 4,
      "zelf": 3,
      "coach": 3,
-     "ploeg": 4
+     "ploeg": 4,
+     "v1v1": 3,
+     "druk": 4,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 80,
     "potentieel": 3,
@@ -1707,7 +1799,11 @@ const DEMO={
      "durf": 3,
      "zelf": 3,
      "coach": 3,
-     "ploeg": 4
+     "ploeg": 4,
+     "v1v1": 3,
+     "druk": 2,
+     "vpos": 3,
+     "ond": 2
     },
     "aanwezigheid": 70,
     "potentieel": 3,
@@ -1743,7 +1839,11 @@ const DEMO={
      "durf": 4,
      "zelf": 4,
      "coach": 4,
-     "ploeg": 4
+     "ploeg": 4,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 95,
     "potentieel": 4,
@@ -1779,7 +1879,11 @@ const DEMO={
      "durf": 4,
      "zelf": 4,
      "coach": 4,
-     "ploeg": 5
+     "ploeg": 5,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 4,
+     "ond": 4
     },
     "aanwezigheid": 98,
     "potentieel": 4,
@@ -1815,11 +1919,15 @@ const DEMO={
      "durf": 3,
      "zelf": 3,
      "coach": 2,
-     "ploeg": 2
+     "ploeg": 2,
+     "v1v1": 2,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 55,
     "potentieel": 2,
-    "advies": "• Sterk in passeren / 1v1 aanvallend en afwerken.\n• Werkpunten: trainingsmentaliteit & inzet en coachbaarheid.\n• Veel talent, maar te vaak afwezig op training. Met meer aanwezigheid kan hij veel verder groeien.",
+    "advies": "• Sterk in passeren / 1v1 aanvallend en afwerken.\n• Werkpunten: 1v1 verdedigend en trainingsmentaliteit & inzet.\n• Veel talent, maar te vaak afwezig op training. Met meer aanwezigheid kan hij veel verder groeien.",
     "doelen": [
      {
       "g": "g_pos_1"
@@ -1851,7 +1959,11 @@ const DEMO={
      "durf": 3,
      "zelf": 4,
      "coach": 3,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 75,
     "potentieel": 3,
@@ -1887,11 +1999,15 @@ const DEMO={
      "durf": 4,
      "zelf": 3,
      "coach": 3,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 4,
+     "druk": 2,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 72,
     "potentieel": 3,
-    "advies": "• Sterk in zelfvertrouwen & durf en passing.\n• Werkpunten: tweevoetigheid en passeren / 1v1 aanvallend.",
+    "advies": "• Sterk in 1v1 verdedigend en zelfvertrouwen & durf.\n• Werkpunten: tweevoetigheid en passeren / 1v1 aanvallend.",
     "doelen": [
      {
       "g": "g_twee_1"
@@ -1923,7 +2039,11 @@ const DEMO={
      "durf": 3,
      "zelf": 4,
      "coach": 4,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 82,
     "potentieel": 3,
@@ -1959,7 +2079,11 @@ const DEMO={
      "durf": 3,
      "zelf": 4,
      "coach": 4,
-     "ploeg": 4
+     "ploeg": 4,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 90,
     "potentieel": 4,
@@ -1995,7 +2119,11 @@ const DEMO={
      "durf": 3,
      "zelf": 3,
      "coach": 3,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 2,
+     "druk": 2,
+     "vpos": 3,
+     "ond": 2
     },
     "aanwezigheid": 62,
     "potentieel": 2,
@@ -2031,7 +2159,11 @@ const DEMO={
      "durf": 3,
      "zelf": 2,
      "coach": 3,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 2
     },
     "aanwezigheid": 56,
     "potentieel": 2,
@@ -2069,7 +2201,11 @@ const DEMO={
      "durf": 5,
      "zelf": 5,
      "coach": 4,
-     "ploeg": 4
+     "ploeg": 4,
+     "v1v1": 4,
+     "druk": 3,
+     "vpos": 4,
+     "ond": 4
     },
     "aanwezigheid": 94,
     "potentieel": 3,
@@ -2109,11 +2245,15 @@ const DEMO={
      "durf": 4,
      "zelf": 5,
      "coach": 4,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 2,
+     "druk": 3,
+     "vpos": 2,
+     "ond": 3
     },
     "aanwezigheid": 90,
     "potentieel": 3,
-    "advies": "• Sterk in afwerken en duelkracht.\n• Werkpunten: tweevoetigheid en passing.\n• Bijna altijd aanwezig; blijf zo doorgaan.",
+    "advies": "• Sterk in afwerken en duelkracht.\n• Werkpunten: 1v1 verdedigend en tweevoetigheid.\n• Bijna altijd aanwezig; blijf zo doorgaan.",
     "review": {
      "0": 0,
      "1": 2
@@ -2149,7 +2289,11 @@ const DEMO={
      "durf": 3,
      "zelf": 4,
      "coach": 5,
-     "ploeg": 4
+     "ploeg": 4,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 88,
     "potentieel": 4,
@@ -2189,7 +2333,11 @@ const DEMO={
      "durf": 5,
      "zelf": 4,
      "coach": 4,
-     "ploeg": 4
+     "ploeg": 4,
+     "v1v1": 3,
+     "druk": 4,
+     "vpos": 3,
+     "ond": 4
     },
     "aanwezigheid": 84,
     "potentieel": 3,
@@ -2229,7 +2377,11 @@ const DEMO={
      "durf": 3,
      "zelf": 3,
      "coach": 3,
-     "ploeg": 4
+     "ploeg": 4,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 74,
     "potentieel": 3,
@@ -2269,7 +2421,11 @@ const DEMO={
      "durf": 4,
      "zelf": 4,
      "coach": 4,
-     "ploeg": 5
+     "ploeg": 5,
+     "v1v1": 4,
+     "druk": 3,
+     "vpos": 4,
+     "ond": 3
     },
     "aanwezigheid": 97,
     "potentieel": 4,
@@ -2309,7 +2465,11 @@ const DEMO={
      "durf": 5,
      "zelf": 5,
      "coach": 5,
-     "ploeg": 5
+     "ploeg": 5,
+     "v1v1": 3,
+     "druk": 4,
+     "vpos": 4,
+     "ond": 4
     },
     "aanwezigheid": 99,
     "potentieel": 4,
@@ -2349,11 +2509,15 @@ const DEMO={
      "durf": 4,
      "zelf": 3,
      "coach": 2,
-     "ploeg": 2
+     "ploeg": 2,
+     "v1v1": 2,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 52,
     "potentieel": 2,
-    "advies": "• Sterk in duelkracht en passeren / 1v1 aanvallend.\n• Werkpunten: trainingsmentaliteit & inzet en coachbaarheid.\n• Veel talent, maar te vaak afwezig op training. Met meer aanwezigheid kan hij veel verder groeien.",
+    "advies": "• Sterk in duelkracht en passeren / 1v1 aanvallend.\n• Werkpunten: 1v1 verdedigend en trainingsmentaliteit & inzet.\n• Veel talent, maar te vaak afwezig op training. Met meer aanwezigheid kan hij veel verder groeien.",
     "review": {
      "0": 2,
      "1": 2
@@ -2389,7 +2553,11 @@ const DEMO={
      "durf": 3,
      "zelf": 5,
      "coach": 3,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 78,
     "potentieel": 3,
@@ -2429,11 +2597,15 @@ const DEMO={
      "durf": 4,
      "zelf": 3,
      "coach": 3,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 4,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 48,
     "potentieel": 2,
-    "advies": "• Sterk in zelfvertrouwen & durf en passing.\n• Werkpunten: tweevoetigheid en passeren / 1v1 aanvallend.\n• Was enkele weken geblesseerd en daardoor weinig te zien. Rustig terug opbouwen.",
+    "advies": "• Sterk in 1v1 verdedigend en zelfvertrouwen & durf.\n• Werkpunten: tweevoetigheid en passeren / 1v1 aanvallend.\n• Was enkele weken geblesseerd en daardoor weinig te zien. Rustig terug opbouwen.",
     "review": {
      "0": 2,
      "1": 2
@@ -2469,7 +2641,11 @@ const DEMO={
      "durf": 3,
      "zelf": 4,
      "coach": 4,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 86,
     "potentieel": 4,
@@ -2509,7 +2685,11 @@ const DEMO={
      "durf": 4,
      "zelf": 5,
      "coach": 4,
-     "ploeg": 4
+     "ploeg": 4,
+     "v1v1": 4,
+     "druk": 3,
+     "vpos": 4,
+     "ond": 3
     },
     "aanwezigheid": 92,
     "potentieel": 4,
@@ -2549,7 +2729,11 @@ const DEMO={
      "durf": 3,
      "zelf": 3,
      "coach": 3,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 3,
+     "druk": 2,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 66,
     "potentieel": 3,
@@ -2589,7 +2773,11 @@ const DEMO={
      "durf": 4,
      "zelf": 2,
      "coach": 3,
-     "ploeg": 3
+     "ploeg": 3,
+     "v1v1": 3,
+     "druk": 3,
+     "vpos": 3,
+     "ond": 3
     },
     "aanwezigheid": 63,
     "potentieel": 2,
@@ -2999,6 +3187,78 @@ const DEMO={
     "es": "Ayudar a recoger el material",
     "en": "Help put away the equipment"
    }
+  },
+  {
+   "id": "g_v1v1_1",
+   "crit": "v1v1",
+   "tekst": {
+    "nl": "Schuin staan en de tegenstander naar buiten dwingen",
+    "es": "Perfilarse y llevar al rival hacia fuera",
+    "en": "Stand side-on and force the opponent wide"
+   }
+  },
+  {
+   "id": "g_v1v1_2",
+   "crit": "v1v1",
+   "tekst": {
+    "nl": "Niet te snel inspringen in een duel",
+    "es": "No lanzarse demasiado pronto al duelo",
+    "en": "Don’t dive into a duel too early"
+   }
+  },
+  {
+   "id": "g_druk_1",
+   "crit": "druk",
+   "tekst": {
+    "nl": "Meteen druk zetten op de balbezitter",
+    "es": "Presionar enseguida al poseedor",
+    "en": "Press the ball carrier straight away"
+   }
+  },
+  {
+   "id": "g_druk_2",
+   "crit": "druk",
+   "tekst": {
+    "nl": "Bij druk zetten een passlijn afsluiten",
+    "es": "Al presionar, cerrar una línea de pase",
+    "en": "Close a passing lane while pressing"
+   }
+  },
+  {
+   "id": "g_vpos_1",
+   "crit": "vpos",
+   "tekst": {
+    "nl": "Altijd tussen tegenstander en doel staan",
+    "es": "Estar siempre entre el rival y la portería",
+    "en": "Always stay between opponent and goal"
+   }
+  },
+  {
+   "id": "g_vpos_2",
+   "crit": "vpos",
+   "tekst": {
+    "nl": "Rugdekking geven aan een medespeler",
+    "es": "Dar cobertura a un compañero",
+    "en": "Cover a teammate"
+   }
+  },
+  {
+   "id": "g_ond_1",
+   "crit": "ond",
+   "tekst": {
+    "nl": "De pass lezen en vroeger in de lijn staan",
+    "es": "Leer el pase y llegar antes a la línea",
+    "en": "Read the pass and get into the lane earlier"
+   }
+  },
+  {
+   "id": "g_ond_2",
+   "crit": "ond",
+   "tekst": {
+    "nl": "Onderscheppen in plaats van tackelen",
+    "es": "Interceptar en lugar de entrar",
+    "en": "Intercept instead of tackling"
+   }
   }
  ]
 };
@@ -3069,8 +3329,13 @@ function status(){const st=$('status'),sb=$('savebar'),v=view(),ss=$('ssave'),sh
  const pend=dirty||!lastSave;st.className=pend?'pend':'ok';st.textContent=dirty?'● '+t('unsaved'):lastSave?'✓ '+t('savedAt')+' '+lastSave:t('noFile');
  if(pend){st.title=t('stTip');st.setAttribute('role','button');st.tabIndex=0}else{st.removeAttribute('title');st.removeAttribute('role');st.removeAttribute('tabindex')}}
 function valid(o){return o&&o.app==='spelersevaluatie'&&Array.isArray(o.secties)&&Array.isArray(o.spelers)&&Array.isArray(o.rondes)&&typeof o.evaluaties==='object'}
+const DEFN=['v1v1','druk','vpos','ond'];
+function needDef(){if(!D||!Array.isArray(D.secties)||D.config?.defAsked)return false;const ids=crits().map(c=>c.id);return['pas1v1','lez'].every(i=>ids.includes(i))&&!DEFN.some(i=>ids.includes(i))}
+function addDef(){const S=JSON.parse(JSON.stringify(STD));DEFN.forEach(id=>{let sec=null,c=null;S.forEach(x=>x.criteria.forEach((y,k)=>{if(y.id===id){sec=x;c=y}}));const tgt=D.secties.find(x=>x.id===sec.id);if(!tgt)return;const k=sec.criteria.findIndex(y=>y.id===id),prev=sec.criteria[k-1]?.id,at=tgt.criteria.findIndex(y=>y.id===prev);tgt.criteria.splice(at>=0?at+1:tgt.criteria.length,0,c)});
+ if(Array.isArray(D.doelen))STDG.filter(g=>DEFN.includes(g.crit)&&!D.doelen.some(x=>x.id===g.id)).forEach(g=>D.doelen.push(JSON.parse(JSON.stringify(g))))}
+function offerDef(){if(demo||!needDef())return;setTimeout(()=>{if(!needDef())return;const yes=confirm(t('defAsk'));if(yes)addDef();D.config.defAsked=true;dirty=true;persist();render()},300)}
 function adopt(o){D=fixPlayers(o);if(!Array.isArray(D.doelen))D.doelen=JSON.parse(JSON.stringify(STDG));D.config=Object.assign({club:'',ploeg:'',categorie:'',seizoen:'',trainer:'',taal:'nl'},D.config||{});pair=null;
- ronde=rlist().slice(-1)[0]||null;speler=null}
+ ronde=rlist().slice(-1)[0]||null;speler=null;offerDef()}
 
 const IDB=(()=>{let p;const db=()=>p||(p=new Promise((res,rej)=>{const r=indexedDB.open('spelersevaluatie',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}));
  return{get:k=>db().then(d=>new Promise(res=>{const q=d.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>res(q.result);q.onerror=()=>res(null)})).catch(()=>null),
@@ -3110,9 +3375,9 @@ function radarG(labels,cur,old,o={}){const n=labels.length;if(n<3)return'';const
  const hi=o.hi||{};labels.forEach((l,i)=>{const[x,y]=pt(i,5.45),anc=Math.abs(x-cx)<8?'middle':x>cx?'start':'end',c=hi[i]==='top'?'#1f8a4c':hi[i]==='low'?'#d0581f':'',w=hi[i]?'800':'600';
   h+=`<text x="${x.toFixed(1)}" y="${(y+(y<cy-5?-2:y>cy+5?fs:5)).toFixed(1)}" text-anchor="${anc}" style="font-size:${fs}px;font-weight:${w}${c?';fill:'+c:''}">${esc(l)}${o.vals===false?'':' '+nf(cur[i])}</text>`});
  return`<svg class="radar" viewBox="0 0 ${W} ${H}" role="img" aria-label="radar">${h}</svg>`}
-const RGRP=[{n:{nl:'Balbeheersing',es:'Control del balón',en:'Ball control'},c:['pas','bal','hand','twee']},{n:{nl:'Aanvallend',es:'Ataque',en:'Attacking'},c:['pas1v1','afw']},{n:{nl:'Positiespel',es:'Juego posicional',en:'Positional play'},c:['pos','bzb','lez']},{n:{nl:'Omschakeling',es:'Transiciones',en:'Transitions'},c:['omv','omw']},{n:null,sec:'fys',c:['snel','coord','kracht']},{n:{nl:'Werkhouding',es:'Actitud',en:'Work ethic'},c:['inzet','door','conc']},{n:{nl:'Karakter',es:'Carácter',en:'Character'},c:['durf','zelf']},{n:{nl:'Teamspeler',es:'Juego en equipo',en:'Team player'},c:['coach','ploeg']}];
-function rgroups(){const ids=crits().map(c=>c.id),g=RGRP.flatMap(x=>x.c);if(ids.length!==g.length||!g.every(i=>ids.includes(i)))return D.secties.length>2?D.secties.map(s=>({l:tx(s.naam),c:s.criteria.map(c=>c.id),t:s.telt})):null;
- return RGRP.map(x=>({l:x.n?tx(x.n):tx(D.secties.find(s=>s.id===x.sec)?.naam)||'Fysiek',c:x.c,t:!x.sec}))}
+const RGRP=[{n:{nl:'Balbeheersing',es:'Control del balón',en:'Ball control'},c:['pas','bal','hand','twee']},{n:{nl:'Aanvallend',es:'Ataque',en:'Attacking'},c:['pas1v1','afw']},{n:{nl:'Positiespel',es:'Juego posicional',en:'Positional play'},c:['pos','bzb','lez']},{n:{nl:'Verdedigen',es:'Defensa',en:'Defending'},c:['v1v1','druk','vpos','ond']},{n:{nl:'Omschakeling',es:'Transiciones',en:'Transitions'},c:['omv','omw']},{n:null,sec:'fys',c:['snel','coord','kracht']},{n:{nl:'Werkhouding',es:'Actitud',en:'Work ethic'},c:['inzet','door','conc']},{n:{nl:'Karakter',es:'Carácter',en:'Character'},c:['durf','zelf']},{n:{nl:'Teamspeler',es:'Juego en equipo',en:'Team player'},c:['coach','ploeg']}];
+function rgroups(){const ids=crits().map(c=>c.id),RG=RGRP.filter(x=>x.c.every(i=>ids.includes(i))),g=RG.flatMap(x=>x.c);if(RG.length<8||ids.length!==g.length)return D.secties.length>2?D.secties.map(s=>({l:tx(s.naam),c:s.criteria.map(c=>c.id),t:s.telt})):null;
+ return RG.map(x=>({l:x.n?tx(x.n):tx(D.secties.find(s=>s.id===x.sec)?.naam)||'Fysiek',c:x.c,t:!x.sec}))}
 const gAvg=(e,g)=>e?mean(g.c.map(i=>e.scores?.[i])):null;
 const radar=(cur,old)=>{const G=rgroups();return G?radarG(G.map(g=>g.l),cur,old):''};
 const barRow=(n,v)=>`<div class="bar"><span>${esc(n)}</span><span class="t"><i style="width:${v==null?0:Math.max(0,(v-1)/4*100)}%;background:var(--barc)"></i></span><b>${nf(v)}</b></div>`;
@@ -3308,7 +3573,8 @@ function pradar(doc,cx,cy,R,labels,cur,old){const n=labels.length;if(n<3)return;
  if(cur.some(v=>v!=null)){doc.setFillColor(198,226,208);doc.setDrawColor(...PC.pitch);doc.setLineWidth(.7);poly(cur,'FD')}
  if(old&&old.some(v=>v!=null)){doc.setDrawColor(70,80,74);doc.setLineDashPattern([1.2,1],0);doc.setLineWidth(.45);poly(old,'S');doc.setLineDashPattern([],0)}
  doc.setFont('helvetica','bold');const two=n>5;doc.setFontSize(two?7:8);doc.setTextColor(...PC.ink);labels.forEach((l,i)=>{const[x,y]=pt(i,5.55),al=Math.abs(x-cx)<2?'center':x>cx?'left':'right';if(two){const yy=y+(y<cy-2?-3:y>cy+2?2.6:-0.6);doc.setFont('helvetica','bold');doc.text(ps(l),x,yy,{align:al});doc.setFont('helvetica','normal');doc.text(nf(cur[i]),x,yy+2.9,{align:al})}else doc.text(ps(l)+' '+nf(cur[i]),x,y+(y<cy-2?-0.5:y>cy+2?3:1.2),{align:al})})}
-function pdfCard(doc,pid,r){const p=P(pid),e=ev(r,pid),pr=prevR(r),o=ev(pr,pid),W=210,M=14,CW=W-2*M;let y=0;
+function pdfCardFit(doc,pid,r){const{jsPDF}=window.jspdf;let sq=0;for(;sq<3;sq++){const tmp=new jsPDF({unit:'mm',format:'a4'});pdfCard(tmp,pid,r,sq);if(tmp.getNumberOfPages()<2)break}pdfCard(doc,pid,r,sq)}
+function pdfCard(doc,pid,r,sq=0){const p=P(pid),e=ev(r,pid),pr=prevR(r),o=ev(pr,pid),W=210,M=14,CW=W-2*M;let y=0;
  doc.setFillColor(...PC.pitch);doc.rect(0,0,W,50,'F');doc.setTextColor(255,255,255);doc.setFont('helvetica','normal');doc.setFontSize(9);
  doc.text(ps([D.config.club,D.config.ploeg,D.config.categorie,D.config.seizoen].filter(Boolean).join(' · ')),M,11);
  doc.setFont('helvetica','bold');doc.text(pfit(doc,p.naam,120,24,14),M,23);
@@ -3326,7 +3592,7 @@ function pdfCard(doc,pid,r){const p=P(pid),e=ev(r,pid),pr=prevR(r),o=ev(pr,pid),
   doc.setFillColor(231,238,246);doc.setDrawColor(74,120,171);doc.setLineWidth(.6);doc.roundedRect(M,y-4,CW,h+3,2.5,2.5,'FD');doc.setFillColor(74,120,171);doc.circle(M+7,y+3.5,3.4,'F');
   doc.setTextColor(255,255,255);doc.setFont('times','bolditalic');doc.setFontSize(12);doc.text('i',M+7,y+5.3,{align:'center'});doc.setTextColor(29,53,80);doc.setFont('helvetica','bold');doc.setFontSize(11);doc.text(ps(x.title),M+14,y+1.5);
   doc.setFont('helvetica','normal');doc.setFontSize(8.5);doc.text(bl,M+14,y+6.5);y+=h+6}
- const LW=82,RX=M+LW+8,RW=CW-LW-8,tight=low(e)&&limited(r)?2:low(e)||limited(r)?1:0,step=[5.4,5,4.7][tight],gap=[5,4.2,3.6][tight];let ly=y,ry=y;
+ const LW=82,RX=M+LW+8,RW=CW-LW-8,tight=low(e)&&limited(r)?2:low(e)||limited(r)?1:0;let step=[5.4,5,4.7][tight]-sq*.35,gap=[5,4.2,3.6][tight]-sq*.6,ly=y,ry=y;
  const head=(txt,x,yy,w,val,dv)=>{doc.setTextColor(...PC.ink);doc.setFont('helvetica','bold');doc.setFontSize(12);doc.text(ps(txt),x,yy);if(val!==undefined){doc.setFontSize(13);doc.text(nf(val),x+w-(dv?11:0),yy,{align:'right'});if(dv){doc.setFontSize(8);doc.setTextColor(...(dv.startsWith('+')?[35,137,76]:dv.startsWith('-')?PC.mut:PC.mut));doc.text(dv,x+w,yy,{align:'right'})}}doc.setDrawColor(...PC.line);doc.setLineWidth(.3);doc.line(x,yy+2,x+w,yy+2)};
  const dtxt=(a,b)=>a==null||b==null?'':Math.abs(a-b)<.05?'=':(a>b?'+':'-')+nf(Math.abs(a-b));
  {const G=rgroups();if(G){const big=G.length>5;pradar(doc,M+LW/2,ly+31,big?21:24,G.map(g=>g.l),G.map(g=>gAvg(e,g)),o?G.map(g=>gAvg(o,g)):null);ly+=72}}
@@ -3378,7 +3644,7 @@ function pdfTeam(r){const{jsPDF}=window.jspdf;const doc=new jsPDF({unit:'mm',for
  doc.setFont('helvetica','normal');doc.setFontSize(8);doc.setTextColor(...PC.mut);doc.text(ps(t('teamLeg')),M,Math.max(ly,ry)+4);
  doc.setFont('helvetica','italic');doc.setFontSize(7.5);doc.text(ps(t('teamDisc')),M,292.5);return cpyStamp(doc)}
 function pdfTeamSave(){try{const doc=pdfTeam(ronde);if(doc)doc.save([t('teamRep'),nice(D.config.club),nice(D.config.ploeg)].filter(Boolean).join(' ')+' – '+mfile(ronde)+'.pdf')}catch(err){flash='PDF: '+(err.message||err);render()}}
-function pdfMake(ids){const{jsPDF}=window.jspdf;const doc=new jsPDF({unit:'mm',format:'a4'});ids=ids.filter(id=>ev(ronde,id));ids.forEach((id,i)=>{if(i)doc.addPage();pdfCard(doc,id,ronde)});cpyStamp(doc);return{doc,n:ids.length}}
+function pdfMake(ids){const{jsPDF}=window.jspdf;const doc=new jsPDF({unit:'mm',format:'a4'});ids=ids.filter(id=>ev(ronde,id));ids.forEach((id,i)=>{if(i)doc.addPage();pdfCardFit(doc,id,ronde)});cpyStamp(doc);return{doc,n:ids.length}}
 function pdfName(ids){return(ids.length===1?[t('pdfOne'),nice(P(ids[0]).naam)]:[t('pdfMany'),nice(D.config.club),nice(D.config.ploeg)]).filter(Boolean).join(' ')+' – '+mfile(ronde)+'.pdf'}
 function pdfSave(ids){try{const{doc,n}=pdfMake(ids);if(n)doc.save(pdfName(ids))}catch(err){flash='PDF: '+(err.message||err);render()}}
 function pdfPrint(ids){try{const{doc,n}=pdfMake(ids);if(!n)return;const u=doc.output('bloburl');const w=window.open(u,'_blank');if(!w)doc.save(pdfName(ids))}catch(err){flash='PDF: '+(err.message||err);render()}}
