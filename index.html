@@ -457,6 +457,21 @@ main{max-width:none;padding-left:var(--side);padding-right:var(--side)}
 select:not(#lang){padding-right:30px!important;background-position:right 10px center}
 .ptab select{min-width:72px;padding-left:10px!important}
 #lang{padding-right:6px!important}
+
+/* posities als lijst */
+.prlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;border-top:1px solid var(--hair);margin-top:4px}
+.prw{display:grid;grid-template-columns:44px minmax(120px,190px) 34px minmax(0,1fr);gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--hair)}
+.prw .pc{justify-self:start;font-size:12px}
+.prn{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prc{font-family:var(--font-club);font-style:italic;font-weight:800;font-size:22px;line-height:1;text-align:right}
+.prl{color:var(--mut);font-size:14px;line-height:1.45}.prl b{color:var(--ink);font-weight:600}
+@media(max-width:900px){.prlist{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.prw{grid-template-columns:44px minmax(0,1fr) 30px;row-gap:2px}.prl{grid-column:2/-1}}
+.prlist{grid-auto-flow:column;grid-template-rows:repeat(6,auto)}
+.prn{white-space:normal;overflow:visible}
+.prw{grid-template-columns:44px minmax(140px,210px) 34px minmax(0,1fr)}
+@media(min-width:901px){body[data-v=ploeg] .grid.g2>.panel:only-child{max-width:calc(50% - 14px)}}
+@media(max-width:900px){.prlist{grid-auto-flow:row;grid-template-rows:none}}
 </style>
 </head>
 <body>
@@ -3118,7 +3133,7 @@ function ploeg(){const ps=act(),pr=prevR(ronde);
  const cs=crits();
  const head=`<tr><th></th><th class="v">${t('colTr')}</th>${D.opstelling?`<th class="v">${t('colWd')}</th>`:''}<th class="v">${t('total')}</th>${D.secties.map(s=>`<th class="v">${esc(tx(s.naam))}</th>`).join('')}<th></th>${cs.map(c=>`<th class="v" title="${esc(tx(c.naam))}">${esc(tx(c.kort)||tx(c.naam))}</th>`).join('')}</tr>`;
  const body=rows.map(x=>`<tr><td class="nm" data-p="${esc(x.p.id)}">${esc(x.p.naam)}</td><td class="att${x.e.aanwezigheid!=null&&x.e.aanwezigheid!==''&&+x.e.aanwezigheid<LOW?' lo':''}">${x.e.aanwezigheid==null||x.e.aanwezigheid===''?'–':esc(x.e.aanwezigheid)+'%'}</td>${D.opstelling?(()=>{const st=opsStats(x.p.id,ronde);return`<td class="att">${st&&st.n?st.played+'/'+st.n:'–'}</td>`})():''}<td class="sum" style="background:${col(x.t)}">${nf(x.t)}</td>${D.secties.map(s=>{const v=sAvg(x.e,s);return`<td class="sum" style="background:${col(v)}">${nf(v)}</td>`}).join('')}<td></td>${cs.map(c=>{const v=x.e.scores?.[c.id];return`<td style="background:${col(v)}">${v==null?'':nf(v)}</td>`}).join('')}</tr>`).join('');
- const posc=POS.map(([c,ab,nm])=>{const l=ps.filter(p=>p.posities.includes(c));return`<div class="panel" style="padding:12px;margin:0"><div class="row sp"><b>${esc(tx(ab))} · ${esc(tx(nm))}</b><span class="fn" style="font-size:26px">${l.length}</span></div><div class="note">${l.map(p=>(p.posities[0]===c?'<b>':'')+esc(p.naam)+(p.posities[0]===c?'</b>':'')).join(', ')||'—'}</div></div>`}).join('');
+ const posc=POS.map(([c,ab,nm])=>{const l=ps.filter(p=>p.posities.includes(c)).sort((a,b)=>(b.posities[0]===c)-(a.posities[0]===c));return`<div class="prw"><span class="pc${l.length?' m':''}">${esc(tx(ab))}</span><span class="prn">${esc(tx(nm))}</span><span class="prc">${l.length}</span><span class="prl">${l.map(p=>p.posities[0]===c?'<b>'+esc(p.naam)+'</b>':esc(p.naam)).join(', ')||'—'}</span></div>`}).join('');
  const opts=[['naam',t('name')],...D.secties.map(s=>[s.id,tx(s.naam)]),['groei',t('growth')]];
  return`<div class="row sp" style="align-items:center"><h2 style="margin-bottom:0">${t('team')} · ${esc(mlabel(ronde))}</h2><div class="row"><button id="pdft" class="pri" title="${esc(t('teamPdf'))}" aria-label="${esc(t('teamPdf'))}">${ic('pdf')}PDF</button></div></div>${limited(ronde)?`<div class="covl pl"><span class="ci" aria-hidden="true">i</span><span>${esc(t('limT'))}: ${esc(limFacts(ronde))}. ${esc(limText(null,ronde).body)}</span></div>`:''}<div style="height:14px"></div>
  <div class="grid g4" style="margin-bottom:16px">${D.secties.map(s=>{const v=mean(rows.map(x=>sAvg(x.e,s))),o=pr?mean(rows.map(x=>sAvg(x.o,s))):null;return`<div class="panel"><div class="lbl">${esc(tx(s.naam))}${s.telt?'':' · '+t('notCount')}</div><div class="row"><span class="fn">${nf(v)}</span>${dl(v,o)}</div></div>`}).join('')}</div>
@@ -3128,7 +3143,7 @@ function ploeg(){const ps=act(),pr=prevR(ronde);
  <div class="panel"><div class="row sp" style="margin-bottom:8px"><h3 style="margin:0">${t('all')}</h3><label class="row" style="gap:8px"><span class="lbl">${t('sort')}</span><select id="sort">${opts.map(([k,n])=>`<option value="${esc(k)}"${k===sortBy?' selected':''}>${esc(n)}</option>`).join('')}</select></label></div>
  <div class="scroll"><table class="heat"><thead>${head}</thead><tbody>${body}</tbody></table></div><p class="note">${t('totNote')} ${t('omsNote')}</p></div>
  <div class="grid g2"><div class="panel"><h3>${t('bestGrowth')}</h3>${groei.length?groei.map(x=>`<div class="bar"><span>${esc(x.p.naam)}</span><span class="t"><i style="width:${Math.min(100,Math.max(4,x.dt/1.5*100))}%;background:var(--s5)"></i></span><b>${dl(x.t,x.t-x.dt)}</b></div>`).join(''):`<p class="note">${t('growthEmpty')}</p>`}</div>
- <div class="panel"><h3>${t('positions')}</h3><div class="posg">${posc}</div><p class="note">${t('mainPos')}</p></div></div>
+ </div><div class="panel"><h3>${t('positions')}</h3><div class="prlist">${posc}</div><p class="note">${t('mainPos')}</p></div>
  ${(()=>{const q=['T1','T2','T3','T4'].map(k=>({k,n:ps.filter(p=>p.kwartaal===k).length})),mx=Math.max(1,...q.map(x=>x.n));return q.some(x=>x.n)?`<div class="panel" style="margin-top:16px"><h3>${t('kw')}</h3>${q.map(x=>`<div class="bar"><span>${x.k}</span><span class="t"><i style="width:${x.n/mx*100}%;background:var(--barc)"></i></span><b>${x.n}</b></div>`).join('')}<p class="note">${t('kwNote')}</p></div>`:''})()}
  ${D.tweede||D.samengevoegd?(()=>{const l=rows.map(x=>({p:x.p,d:dfx(ronde,x.p.id)})).filter(x=>x.d.length);return`<div class="panel" style="margin-top:16px"><h3>${t('t2Diff')}</h3><p class="note">${t('t2DiffNote')} (${esc(D.samengevoegd?D.samengevoegd.trainers.join(', '):(D.config.trainer||'1')+' / '+t2name())})</p>${l.length?l.map(x=>`<div class="li" style="padding:4px 0"><b>${esc(x.p.naam)}</b><span>${x.d.map(y=>esc(tx(y.c.naam))+' '+nf(y.a)+' / '+nf(y.b)).join(' · ')}</span></div>`).join(''):`<p class="note">${t('t2None')}</p>`}</div>`})():''}`}
 
