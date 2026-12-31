@@ -3199,8 +3199,25 @@ function kaart(){const ps=act();if(!ps.length)return`<div class="panel empty">${
  <div class="row">${e?`<button id="pdf1" class="pri" title="${esc(t('pdfSave'))}" aria-label="${esc(t('pdfSave'))}">${ic('pdf')}PDF</button>`:''}<details class="more-menu"><summary class="ico" title="${esc(t('moreM'))}" aria-label="${esc(t('moreM'))}"><span aria-hidden="true">⋯</span></summary><div><button id="pdfall">${ic('pdf')}${t('pdfAll')}</button>${e?`<button id="pr1">${ic('print')}${t('print')}</button><button id="copy">${ic('copy')}${t('copy')}</button>`:''}</div></details><span id="cmsg" class="note"></span></div></div>`;
  if(!e)return sel+`<div class="panel empty">${esc(p.naam)} ${t('notYet')} ${esc(mlabel(ronde))}. <a href="#evalueren">${t('evalNow')}</a>.</div>`;
  return sel+card(speler,ronde)}
-function cardText(){const p=P(speler),e=ev(ronde,speler);if(!e)return'';
- return`${p.naam} – ${mlabel(ronde)}\n${t('total')}: ${nf(tot(e))}\n`+D.secties.map(s=>`\n${tx(s.naam)}: ${nf(sAvg(e,s))}${s.telt?'':' ('+t('notCount')+')'}\n`+s.criteria.map(c=>`  ${tx(c.naam)}: ${nf(e.scores?.[c.id])}`).join('\n')).join('\n')+`\n\n${t('advice')}:\n${e.advies||''}`}
+function cardText(){const pid=speler,r=ronde,p=P(pid),e=ev(r,pid);if(!e)return'';
+ const pr=prevR(r),o=ev(pr,pid),pg=goalsOf(evO(pr,pid)),ng=goalsOf(evO(r,pid)),strip=h=>{const d=document.createElement('div');d.innerHTML=h;return d.textContent.replace(/\s+/g,' ').trim()};
+ const sc=crits().map(c=>({c,v:e.scores?.[c.id]})).filter(x=>x.v!=null),st=[...sc].sort((a,b)=>b.v-a.v).slice(0,3),wp=sc.filter(x=>x.c.s.telt).sort((a,b)=>a.v-b.v).slice(0,2);
+ const dlt=(a,b)=>a==null||b==null||Math.abs(a-b)<.05?'':` (${a-b>0?'+':'−'}${nf(Math.abs(a-b))})`,L=[];
+ L.push(`${p.naam} – ${mlabel(r)}`);const cfg=[D.config.club,D.config.ploeg,D.config.seizoen].filter(Boolean).join(' · ');if(cfg)L.push(cfg);
+ if(p.posities.length)L.push(`${t('posShort')}: ${p.posities.map(posName).join(', ')}`);
+ L.push(`${t('total')}: ${nf(tot(e))}${o?dlt(tot(e),tot(o)):''}`);
+ if(e.aanwezigheid!=null&&e.aanwezigheid!=='')L.push(`${t('att')}: ${e.aanwezigheid}%`);
+ const who=D.samengevoegd?jointL(r,pid):D.config.trainer?'Trainer: '+D.config.trainer:'';if(who)L.push(who);
+ if(limited(r)){const x=limText(e,r);L.push(`${x.title}. ${x.body}`)}
+ const w=strip(warnBox(e));if(w)L.push(w);
+ const blk=(h,a)=>{if(a.length){L.push('',h,...a)}};
+ blk(t('strengths'),st.map(x=>`- ${tx(x.c.naam)}: ${nf(x.v)}`));
+ blk(t('work'),wp.map(x=>`- ${tx(x.c.naam)}: ${nf(x.v)}`));
+ if(pg.length)blk(t('prevGoals'),gList(evO(pr,pid)).map((it,i)=>{if(!it||!it.t)return null;const v=evO(r,pid)?.review?.[i],f=goalFollow(it,r,pid);return`- ${it.t}${v!=null?' ('+t('gSt')[v]+')':''}${f?' – '+f:''}`}).filter(Boolean));
+ blk(t('goalsT'),ng.map(g=>`- ${g}`));
+ D.secties.forEach(s=>{L.push('',`${tx(s.naam)}: ${nf(sAvg(e,s))}${o?dlt(sAvg(e,s),sAvg(o,s)):''}${s.telt?'':' ('+t('notInTotal')+')'}`);s.criteria.forEach(c=>L.push(`  ${tx(c.naam)}: ${e.ng?.[c.id]?t('ngS'):nf(e.scores?.[c.id])}`))});
+ L.push('',t('advice'),e.advies||t('noAdvice'),'',t('disc'));
+ return L.join('\n')}
 function doPrint(ids){$('print').innerHTML=ids.filter(id=>ev(ronde,id)).map(id=>`<div class="pcard">${card(id,ronde)}</div>`).join('');window.print()}
 
 const legend=()=>`<div class="legend"><span class="lbl">${t('scaleT')}:</span>${t('scaleL').map((l,i)=>`<span><b style="background:var(--s${i+1})">${i+1}</b>${esc(l)}</span>`).join('')}</div>`;
