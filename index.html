@@ -472,6 +472,9 @@ select:not(#lang){padding-right:30px!important;background-position:right 10px ce
 .prw{grid-template-columns:44px minmax(140px,210px) 34px minmax(0,1fr)}
 @media(min-width:901px){body[data-v=ploeg] .grid.g2>.panel:only-child{max-width:calc(50% - 14px)}}
 @media(max-width:900px){.prlist{grid-auto-flow:row;grid-template-rows:none}}
+
+.swapin{animation:swapIn .22s var(--ease) both}@keyframes swapIn{from{opacity:.25}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.swapin{animation:none}}
 </style>
 </head>
 <body>
@@ -3718,7 +3721,7 @@ function parseNames(txt){return String(txt||'').split(/\r?\n/).map(l=>l.trim()).
 function enterDemo(){if(!demo){realD=D;realDirty=dirty}demo=true;pair=null;D=fixPlayers(JSON.parse(JSON.stringify(DEMO)));if(!Array.isArray(D.doelen))D.doelen=JSON.parse(JSON.stringify(STDG));ronde=rlist().slice(-1)[0]||null;speler=null;flash='';location.hash='ploeg';render()}
 function leaveDemo(){if(!demo)return;demo=false;D=realD||blank();dirty=realDirty;realD=null;ronde=rlist().slice(-1)[0]||null;speler=null;pair=null}
 let fadeKey=null,fadeRaf=0;
-function fadeCheck(){fadeRaf=0;const vis=[...app.querySelectorAll('.fo:not(.fin)')].filter(x=>x.getBoundingClientRect().top<innerHeight-30);vis.forEach((x,j)=>{x.style.transitionDelay=Math.min(j,5)*100+'ms';x.classList.add('fin');setTimeout(()=>{x.classList.remove('fo','fin');x.style.transitionDelay=''},1300)})}
+function fadeCheck(){fadeRaf=0;const vis=[...app.querySelectorAll('.fo:not(.fin)')].filter(x=>x.getBoundingClientRect().top<innerHeight-30);vis.forEach((x,j)=>{x.style.transitionDelay=Math.min(j,5)*100+'ms';x.classList.add('fin');setTimeout(()=>{x.classList.remove('fo','fin');x.style.transitionDelay='';if(!x.className)x.removeAttribute('class');if(!x.getAttribute('style'))x.removeAttribute('style')},1300)})}
 addEventListener('scroll',()=>{if(!fadeRaf&&app.querySelector('.fo:not(.fin)'))fadeRaf=requestAnimationFrame(fadeCheck)},{passive:true});
 function fadeIn(v){const k=v+'|'+(v==='kaart'?speler:'')+'|'+lang+'|'+demo;if(k===fadeKey)return;fadeKey=k;
  const sel={start:'.welcome .wlay, .welcome .wcont, .welcome .wg > .wc, .welcome .ihint, .welcome .wfoot',ploeg:'#app > .grid > .panel, #app > .panel',kaart:'.card > div > *',evalueren:'#app > .legend, #app > .panel, #app > .crith, #app > details',instellingen:'#app > .panel, #app > .grid > .panel, #app > details'}[v];
@@ -3733,7 +3736,19 @@ function render(){document.documentElement.lang=lang;$('lang').value=lang;{const
  const v=view();$('nav').style.display=(v==='start'||v==='nieuw')?'none':'';[...$('nav').children].forEach((a,i)=>{a.innerHTML=ic(['home','team','card','eval','gear'][i])+'<span>'+(innerWidth<600?t('tabsS')[i]:esc(t('tabs')[i]))+'</span>';a.toggleAttribute('aria-current',a.hash==='#'+v)});
  const y=scrollY,bar=demo?`<div class="demob"><span class="dt">${(([a,...r])=>`<b>${esc(a)}</b>${r.length?' · '+esc(r.join(' · ')):''}`)(t('demoShort').split(' · '))}</span><span class="da"><button class="lnk" id="d_close">${t('closeL')}</button></span></div>`:'';
  const intro=v==='start'||v==='nieuw';$('status').style.visibility=intro?'hidden':'';
- app.innerHTML=bar+(['ploeg','kaart','evalueren'].includes(v)?rbar(v)+(D.samengevoegd?`<div class="mgban">${ic('user2')}<span>${esc(t('mgBan').replace('{n}',D.samengevoegd.trainers.length).replace('{t}',D.samengevoegd.trainers.join(', ')).replace('{d}',D.samengevoegd.datum))}</span></div>`:''):'')+(v==='start'?startView():v==='nieuw'?nieuwView():v==='ploeg'?ploeg():v==='kaart'?kaart():v==='evalueren'?evalueren():instellingen());scrollTo(0,y);status();fadeIn(v)}
+ const html=bar+(['ploeg','kaart','evalueren'].includes(v)?rbar(v)+(D.samengevoegd?`<div class="mgban">${ic('user2')}<span>${esc(t('mgBan').replace('{n}',D.samengevoegd.trainers.length).replace('{t}',D.samengevoegd.trainers.join(', ')).replace('{d}',D.samengevoegd.datum))}</span></div>`:''):'')+(v==='start'?startView():v==='nieuw'?nieuwView():v==='ploeg'?ploeg():v==='kaart'?kaart():v==='evalueren'?evalueren():instellingen());
+ const swap=v==='evalueren'&&lastRV==='evalueren'&&lastRK===emode+'|'+ronde+'|'+lang+'|'+demo;
+ if(swap)morph(app,html,lastRP!==(emode==='crit'?ecrit:speler));else app.innerHTML=html;
+ lastRV=v;lastRK=emode+'|'+ronde+'|'+lang+'|'+demo;lastRP=emode==='crit'?ecrit:speler;
+ if(!swap)scrollTo(0,y);status();fadeIn(v)}
+let lastRV=null,lastRK=null,lastRP=null;
+function morph(root,html,anim){const tmp=document.createElement('div');tmp.innerHTML=html;const nw=[...tmp.children],old=[...root.children];
+ if(nw.length!==old.length){root.innerHTML=html;return}
+ nw.forEach((n,i)=>{const o=old[i];if(o.outerHTML===n.outerHTML)return;
+  if(o.tagName===n.tagName&&o.className===n.className&&o.children.length===n.children.length&&o.children.length&&!anim){[...n.children].forEach((c,k)=>{const oc=o.children[k];if(oc.outerHTML!==c.outerHTML)oc.replaceWith(c.cloneNode(true))});[...n.attributes].forEach(a=>{if(o.getAttribute(a.name)!==a.value)o.setAttribute(a.name,a.value)});return}
+  const c=n.cloneNode(true);if(anim&&!reduceMo())c.classList.add('swapin');o.replaceWith(c)})}
+const reduceMo=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+function toEval(){const el=document.querySelector('#app .crith, #app .emode')||document.querySelector('#app .panel.stick');if(!el)return;const top=el.getBoundingClientRect().top+scrollY-90;if(scrollY>top)scrollTo({top,behavior:reduceMo()?'auto':'smooth'})}
 const ch=(fn)=>{fn();persist();render()};
 
 $('cpy').addEventListener('click',e=>{if(e.target.closest('[data-about]')){aboutOpen=true;if(demo)leaveDemo();setTimeout(()=>{render();$('about')?.scrollIntoView({block:'start'})},0)}});
@@ -3748,14 +3763,14 @@ app.addEventListener('click',async e=>{const b=e.target.closest('button,td.nm');
  if(b.id==='rnew'){rnOpen=!rnOpen;render();if(rnOpen)$('nmonth')?.focus();return}
  if(b.id==='rcancel'){rnOpen=false;return render()}
  if(b.matches('td.nm')){speler=d.p;location.hash='kaart';return}
- if(['pv','nx','nextp','epv','enx'].includes(b.id)){const ps=act(),i=ps.findIndex(p=>p.id===speler);speler=ps[(i+(b.id==='pv'||b.id==='epv'?ps.length-1:1))%ps.length].id;render();if(b.id==='nextp'||b.id==='epv'||b.id==='enx')scrollTo(0,0);return}
+ if(['pv','nx','nextp','epv','enx'].includes(b.id)){const ps=act(),i=ps.findIndex(p=>p.id===speler);speler=ps[(i+(b.id==='pv'||b.id==='epv'?ps.length-1:1))%ps.length].id;render();if(b.id==='nextp'||b.id==='epv'||b.id==='enx')(view()==='evalueren'?toEval():scrollTo(0,0));return}
  if(d.k){const v=+d.v;return ch(()=>{const x=E(d.p);if(d.k==='_pot')x.potentieel=x.potentieel===v?null:v;else{x.scores[d.k]=v;if(x.ng)delete x.ng[d.k];if(x.carry)delete x.carry[d.k]}})}
  if(d.ng){return ch(()=>{const x=E(d.p);x.ng=x.ng||{};if(x.carry?.[d.ng]&&x.ng[d.ng]){delete x.carry[d.ng];return}if(x.ng[d.ng])delete x.ng[d.ng];else{x.ng[d.ng]=true;delete x.scores[d.ng]}if(x.carry)delete x.carry[d.ng]})}
  if(d.em){emode=d.em;try{localStorage.setItem(KEY+'-emode',emode)}catch{}return render()}
  if(b.id==='carryp')return ch(()=>{carryFrom(speler)});
  if(b.id==='carryok')return ch(()=>{const x=E();delete x.carry});
  if(b.id==='carryc')return ch(()=>{act().forEach(p=>carryFrom(p.id,ecrit))});
- if(b.id==='cpv'||b.id==='cnx'||b.id==='cnx2'){const cs=crits(),i=cs.findIndex(c=>c.id===ecrit);ecrit=cs[(i+(b.id==='cpv'?cs.length-1:1))%cs.length].id;render();if(b.id==='cnx2')scrollTo(0,0);return}
+ if(b.id==='cpv'||b.id==='cnx'||b.id==='cnx2'){const cs=crits(),i=cs.findIndex(c=>c.id===ecrit);ecrit=cs[(i+(b.id==='cpv'?cs.length-1:1))%cs.length].id;render();if(b.id==='cnx2')toEval();return}
  if(d.pos){return ch(()=>{const p=P(speler),j=p.posities.indexOf(d.pos);if(j>=0)p.posities.splice(j,1);else if(p.posities.length<3)p.posities.push(d.pos)})}
  if(b.id==='bsave2'||b.id==='ssave')return saveFile();
  if(b.closest('.more-menu'))b.closest('.more-menu').open=false;
